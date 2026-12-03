@@ -219,7 +219,7 @@ System.register([], function (e) {
         deckIntro: "チャプターごとの1つのスライド({n}):その日付、タイトル、テキスト、およびメモのマップは、任意のブラウザで再生する1つのファイルで、スピーカーノートとして。 地図は、すべてのチャプターを通り抜けて写真を撮るのを歩き回ります。",
         deckHtml: "Webスライドショー",
         deckHtmlHint: "任意のブラウザで再生する1つの.htmlファイル:矢印移動、S for Note、PはPDFに印刷します。",
-        deckCancel: "停止",
+        deckCancel: "ストップ",
         deckProgress: "写真を撮る {i} インフォメーション {n}・・・",
         deckCaption: "{n} 最新機能 {unit}",
         deckDone: "準備ができたスライド: {n} ダウンロードした章。",

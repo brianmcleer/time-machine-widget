@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Odaberi kartu",
         selectMapHint: "Vremenski stroj pokreće slojeve ove karte.",
-        secRange: "Vremenski raspon",
+        secRange: "Vremenski opseg",
         granularity: "Korak klizača",
         granularityHint: "Koliko se jedan usjek na klizaču pomiče kada se widget otvori.",
         stepSize: "Jedinice po usjeku",

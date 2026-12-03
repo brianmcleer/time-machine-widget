@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Wybierz mapę",
         selectMapHint: "Time Machine napędza warstwy tej mapy.",
-        secRange: "Zakres czasu",
+        secRange: "Zakres czasowy",
         granularity: "Stopień suwaka",
         granularityHint: "Jak daleko jeden nacięcie na suwak porusza się, gdy widget otwiera.",
         stepSize: "Jednostki na nacięcie",
@@ -229,7 +229,7 @@ System.register([], function (e) {
         ieHint: "Przenieś te ustawienia pomiędzy aplikacjami jako XML.",
         ieExport: "Pobierz XML",
         ieCopy: "Kopiuj XML",
-        ieCopied: "Skopiowane.",
+        ieCopied: "Skopiowano.",
         ieCopyFail: "Nie można skopiować. Użyj zamiast tego pobierania.",
         ieImportLabel: "XML do importu",
         ieImportFile: "Wybierz plik...",

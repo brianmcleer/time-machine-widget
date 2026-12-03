@@ -219,7 +219,7 @@ System.register([], function (e) {
         deckIntro: "Uno slide per capitolo ({n}): la mappa a quella data, il titolo, il testo e le note come note di altoparlante, in un file che gioca in qualsiasi browser. La mappa attraversa ogni capitolo per scattare le foto; lasciala sola mentre lo fa.",
         deckHtml: "Web slideshow",
         deckHtmlHint: "Un file .html che gioca in qualsiasi browser: frecce da spostare, S per note, P da stampare in PDF.",
-        deckCancel: "Termine",
+        deckCancel: "Fermati.",
         deckProgress: "Fare foto {i} di {n}...",
         deckCaption: "{n} caratteristiche datate {unit}",
         deckDone: "Scivoli pronti: {n} capitoli scaricati.",

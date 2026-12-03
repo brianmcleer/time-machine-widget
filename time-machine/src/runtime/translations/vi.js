@@ -200,7 +200,7 @@ System.register([], function (e) {
         storyCopied: "XML đã sao chép. Dán nó vào thiết lập ô điều khiển, Nhập và xuất khẩu.",
         storyCopyFail: "Không thể sao chép. Dùng XML để tải về.",
         storyDownloaded: "XML đã tải về.",
-        storyClear: "Xóa tất cả",
+        storyClear: "Gỡ bỏ hết",
         storyClearConfirm: "Gỡ bỏ hết {n} Chương được viết ở đây? Chuyện này không thể thay đổi được.",
         storyKeep: "Những chương này chỉ sống trong trình duyệt này. Sao chép XML vào máy xây dựng để giữ chúng trong ứng dụng.",
         autoTitle: "Chương từ dữ liệu",

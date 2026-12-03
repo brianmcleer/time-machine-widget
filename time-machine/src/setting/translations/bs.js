@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Odaberi kartu",
         selectMapHint: "Time Machine drives the layers of this map.",
-        secRange: "Vremenski raspon",
+        secRange: "Time range",
         granularity: "Korak klizača",
         granularityHint: "How far one notch on the slider moves when the widget opens.",
         stepSize: "Units per notch",

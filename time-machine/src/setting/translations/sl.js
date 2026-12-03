@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Izberi karto",
         selectMapHint: "Časovni stroj poganja plasti tega zemljevida.",
-        secRange: "Časovni razpon",
+        secRange: "Časovni okvir",
         granularity: "Drsnik korak",
         granularityHint: "Kako daleč se premakne ena zareza na drsniku, ko se odpre gradnik.",
         stepSize: "Enote na zarezo",

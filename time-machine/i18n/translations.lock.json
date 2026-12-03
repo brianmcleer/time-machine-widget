@@ -359,14 +359,14 @@
       },
       "locales": {
         "ar": {
-          "file": "ae8491653169",
+          "file": "79101f0e22dd",
           "counts": {
-            "esri": 50,
-            "esri-check": 2,
+            "esri": 46,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -1181,6 +1181,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "إزالة كل شيء",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "إزالة كل شيء {n} فصول هنا؟ هذا لا يمكن أن يزول",
               "src": "machine",
@@ -1266,6 +1271,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "توقف",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "التقط صورة {i} of of {n}...",
               "src": "machine",
@@ -1290,6 +1300,11 @@
               "t": "لا يمكن أخذ صور",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "ألف {s} Second WebM of the whole timeline: the map at each step with the date and chapter on a caption strip. الخريطه تدور بينما تُسجل",
@@ -1864,14 +1879,14 @@
           }
         },
         "bg": {
-          "file": "7d852304c3bd",
+          "file": "45c3a72a1349",
           "counts": {
-            "esri": 50,
+            "esri": 47,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -2686,6 +2701,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Премахване на всички",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Премахване на всички {n} глави направени тук? Това не може да бъде отменено.",
               "src": "machine",
@@ -2771,6 +2791,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Спри!",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Снимане {i} на {n}...",
               "src": "machine",
@@ -2795,6 +2820,11 @@
               "t": "Няма снимки.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Видео",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} Втора WebM на цялата времева линия: картата на всяка стъпка с датата и главата на надпис лента. Картата играе, докато записва.",
@@ -3369,16 +3399,16 @@
           }
         },
         "bs": {
-          "file": "b3c110df913c",
+          "file": "0191818ea57d",
           "counts": {
-            "esri": 49,
+            "esri": 46,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 163,
+            "machine": 165,
             "stale": 0,
-            "missing": 135
+            "missing": 136
           },
           "entries": {
             "_widgetLabel": {
@@ -4171,6 +4201,16 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Ukloni",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
+            },
             "arial": {
               "t": "Arial",
               "src": "machine",
@@ -4199,14 +4239,14 @@
           }
         },
         "ca": {
-          "file": "50931149723c",
+          "file": "2438b1749b6a",
           "counts": {
-            "esri": 47,
+            "esri": 44,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 300,
+            "machine": 303,
             "stale": 0,
             "missing": 0
           },
@@ -5031,6 +5071,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Elimina- ho tot",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Elimina- ho tot {n} Els capítols fets aquí? No es pot desfer.",
               "src": "machine",
@@ -5116,6 +5161,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Atura",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Fent una foto {i} de {n}...",
               "src": "machine",
@@ -5140,6 +5190,11 @@
               "t": "No es poden fer fotos.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Vídeo",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} La segona webM de tota la línia temporal: el mapa a cada pas amb la data i capítol sobre una tira de títol. El mapa juga mentre es registre.",
@@ -5714,14 +5769,14 @@
           }
         },
         "cs": {
-          "file": "202334513340",
+          "file": "73ef3095dfe7",
           "counts": {
-            "esri": 45,
+            "esri": 43,
             "esri-check": 6,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 299,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -6536,6 +6591,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Odstranit všechny",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Odstranit všechny {n} Tady jsou kapitoly? To se nedá odčinit.",
               "src": "machine",
@@ -6620,6 +6680,11 @@
               "t": "Jeden .html soubor, který hraje v libovolném prohlížeči: šipky pro pohyb, S pro poznámky, P pro tisk do PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Přestaň.",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Fotit {i} z {n}...",
@@ -7226,12 +7291,12 @@
         "da": {
           "file": "791c3e629de3",
           "counts": {
-            "esri": 47,
+            "esri": 46,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 302,
+            "machine": 303,
             "stale": 0,
             "missing": 0
           },
@@ -8056,6 +8121,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Fjern alle",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Fjern alle {n} - Har du lavet kapitler her? Det kan ikke gøres om.",
               "src": "machine",
@@ -8749,14 +8819,14 @@
           }
         },
         "de": {
-          "file": "235c6524daed",
+          "file": "51aef737e925",
           "counts": {
-            "esri": 48,
-            "esri-check": 2,
+            "esri": 47,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 300,
+            "machine": 302,
             "stale": 0,
             "missing": 0
           },
@@ -9576,6 +9646,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Entfernen Sie alle",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Entfernen Sie alle {n} Kapitel hier gemacht? Das kann nicht rückgängig gemacht werden.",
               "src": "machine",
@@ -9660,6 +9735,11 @@
               "t": "Eine .html-Datei, die in jedem Browser abgespielt wird: Pfeile zum Bewegen, S für Notizen, P zum Drucken in PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Stopp",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Fotografieren {i} von {n}...",
@@ -10264,14 +10344,14 @@
           }
         },
         "el": {
-          "file": "eaf9f78e1cb9",
+          "file": "6ae81e1161dc",
           "counts": {
-            "esri": 48,
-            "esri-check": 4,
+            "esri": 46,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -11086,6 +11166,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Αφαίρεση όλων",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Αφαίρεση όλων {n} κεφάλαια που έγιναν εδώ; Αυτό δεν μπορεί να αναιρεθεί.",
               "src": "machine",
@@ -11171,6 +11256,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Σταμάτημα",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Λήψη φωτογραφίας {i} του {n}...",
               "src": "machine",
@@ -11195,6 +11285,11 @@
               "t": "Δεν μπορούσαν να τραβηχτούν φωτογραφίες.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Βίντεο",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "Α {s} δεύτερο WebM όλου του χρονοδιαγράμματος: ο χάρτης σε κάθε βήμα με την ημερομηνία και το κεφάλαιο σε μια ταινία λεζάντα. Ο χάρτης παίζει όσο καταγράφει.",
@@ -11769,14 +11864,14 @@
           }
         },
         "es": {
-          "file": "c95e0f578a31",
+          "file": "c8453e3ad39d",
           "counts": {
-            "esri": 48,
+            "esri": 45,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 299,
+            "machine": 302,
             "stale": 0,
             "missing": 0
           },
@@ -12596,6 +12691,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Quitar todo",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Quitar todo {n} capítulos hechos aquí? Esto no puede ser deshecho.",
               "src": "machine",
@@ -12681,6 +12781,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Para.",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Tomando una foto {i} de {n}...",
               "src": "machine",
@@ -12705,6 +12810,11 @@
               "t": "No se pueden tomar fotos.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} segundo WebM de toda la línea de tiempo: el mapa a cada paso con la fecha y capítulo sobre una tira de captura. El mapa juega mientras registra.",
@@ -13279,14 +13389,14 @@
           }
         },
         "et": {
-          "file": "7bd3596aa7ad",
+          "file": "8ce1c91660c3",
           "counts": {
-            "esri": 47,
-            "esri-check": 4,
+            "esri": 44,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 299,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -14101,6 +14211,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Eemalda kõik",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Eemalda kõik {n} siin tehtud peatükid? Seda ei saa tagasi võtta.",
               "src": "machine",
@@ -14185,6 +14300,11 @@
               "t": "Üks .html-fail, mis mängib igas brauseris: nooled liigutamiseks, S märkmete jaoks, P printimiseks PDF-ile.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Lõpeta",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Pildistamine {i} ühest {n}...",
@@ -14791,12 +14911,12 @@
         "fi": {
           "file": "a3905348b001",
           "counts": {
-            "esri": 47,
-            "esri-check": 4,
+            "esri": 44,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 299,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -15611,6 +15731,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Poista kaikki",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Poista kaikki {n} Täällä tehtyjä lukuja? Tätä ei voi perua.",
               "src": "machine",
@@ -15695,6 +15820,11 @@
               "t": "Yksi .html tiedosto, joka soittaa missä tahansa selaimessa: nuolia liikkua, S muistiinpanoja, P tulostaa PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Lopeta",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Kuvan ottaminen {i} / {n}...",
@@ -16299,14 +16429,14 @@
           }
         },
         "fr": {
-          "file": "d3228a06c4e2",
+          "file": "685a0307a0d1",
           "counts": {
-            "esri": 49,
-            "esri-check": 0,
+            "esri": 42,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 305,
             "stale": 0,
             "missing": 0
           },
@@ -16390,6 +16520,11 @@
               "t": "Position du diviseur",
               "src": "machine",
               "h": "b8a8c9bd17f3"
+            },
+            "pause": {
+              "t": "Pause",
+              "src": "machine",
+              "h": "781961bc81c2"
             },
             "stepBack": {
               "t": "En arrière un pas",
@@ -17136,6 +17271,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Tout supprimer",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Tout supprimer {n} Des chapitres faits ici ? Cela ne peut pas être annulé.",
               "src": "machine",
@@ -17221,6 +17361,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Arrête",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Prise de vue {i} des {n}...",
               "src": "machine",
@@ -17245,6 +17390,11 @@
               "t": "Aucune photo ne pouvait être prise.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Vidéo",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} deuxième WebM de toute la chronologie : la carte à chaque étape avec la date et le chapitre sur une bande de sous-titres. La carte joue pendant qu'elle enregistre.",
@@ -17819,14 +17969,14 @@
           }
         },
         "he": {
-          "file": "1cf04d5e865f",
+          "file": "4d621c3bbb54",
           "counts": {
-            "esri": 50,
-            "esri-check": 2,
+            "esri": 46,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -18641,6 +18791,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "הסר את הכל",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "הסר את הכל {n} פרקים עשו כאן? זה לא יכול להיות בלתי חוקי.",
               "src": "machine",
@@ -18726,6 +18881,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "תפסיקו להפסיק",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "תמונה {i} של {n}......",
               "src": "machine",
@@ -18750,6 +18910,11 @@
               "t": "לא ניתן לצלם תמונות.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "וידאו",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A A A A {s} 2 WebM של כל ציר הזמן: המפה בכל שלב עם התאריך והפרק על רצועת כתוביות. המפה עוברת בזמן שהיא מתעדת.",
@@ -19324,14 +19489,14 @@
           }
         },
         "hr": {
-          "file": "af437a60bb86",
+          "file": "05b8503fdbe8",
           "counts": {
-            "esri": 49,
+            "esri": 46,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -20146,6 +20311,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Ukloni",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Ukloni sva {n} poglavlja napravljena ovdje? Ovo se ne može poništiti.",
               "src": "machine",
@@ -20231,6 +20401,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Zaustavi",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Slikanje {i} {n}...",
               "src": "machine",
@@ -20255,6 +20430,11 @@
               "t": "Nema slikanja.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} drugi WebM cijele vremenske linije: karta na svakom koraku s datumom i poglavljem na naslovnoj traci. Karta igra kroz dok snima.",
@@ -20829,14 +21009,14 @@
           }
         },
         "hu": {
-          "file": "9d09332e5980",
+          "file": "4ad832979d8e",
           "counts": {
-            "esri": 48,
-            "esri-check": 4,
+            "esri": 44,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -21651,6 +21831,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Eltávolítás",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Eltávolítás {n} Itt készült? Ezt nem lehet visszacsinálni.",
               "src": "machine",
@@ -21736,6 +21921,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Állj!",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Fényképezés {i} II. {n}...",
               "src": "machine",
@@ -21760,6 +21950,11 @@
               "t": "Nem lehet képeket készíteni.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Videó",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} második WebM az egész idővonal: a térkép minden lépésnél a dátum és a fejezet a felirat szalag. A térkép végigmegy, amíg felveszi.",
@@ -22334,14 +22529,14 @@
           }
         },
         "id": {
-          "file": "8c7885bea9b4",
+          "file": "e58a02ec68e2",
           "counts": {
-            "esri": 44,
-            "esri-check": 5,
+            "esri": 43,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 303,
             "stale": 0,
             "missing": 0
           },
@@ -23166,6 +23361,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Hapus semua",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Hapus semua {n} Bab dibuat di sini? Ini tak bisa dibatalkan.",
               "src": "machine",
@@ -23250,6 +23450,11 @@
               "t": "Satu berkas .html yang diputar dalam peramban: panah untuk memindahkan, S untuk catatan, P untuk mencetak ke PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Berhenti",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Mengambil gambar {i} dari {n}...",
@@ -23854,14 +24059,14 @@
           }
         },
         "it": {
-          "file": "3960337e2f79",
+          "file": "b6244eb69bcc",
           "counts": {
-            "esri": 50,
+            "esri": 48,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 299,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -24676,6 +24881,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Rimuovi tutto",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Rimuovi tutto {n} capitoli fatti qui? Questo non può essere annullato.",
               "src": "machine",
@@ -24760,6 +24970,11 @@
               "t": "Un file .html che gioca in qualsiasi browser: frecce da spostare, S per note, P da stampare in PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Fermati.",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Fare foto {i} di {n}...",
@@ -25364,14 +25579,14 @@
           }
         },
         "ja": {
-          "file": "e13c879dd1bd",
+          "file": "33e3dd140ea8",
           "counts": {
-            "esri": 50,
-            "esri-check": 2,
+            "esri": 46,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -26186,6 +26401,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "すべて削除",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "すべて削除 {n} ここで作った章? これは元に戻すことができません。",
               "src": "machine",
@@ -26271,6 +26491,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "ストップ",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "写真を撮る {i} インフォメーション {n}・・・",
               "src": "machine",
@@ -26295,6 +26520,11 @@
               "t": "写真は撮影できません。",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "ビデオ",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "ツイート {s} タイムライン全体の第二のWebM:キャプションストリップの日付と章で各ステップのマップ。 地図は記録しながら再生します。",
@@ -26869,14 +27099,14 @@
           }
         },
         "ko": {
-          "file": "2c2a5bc1322d",
+          "file": "e0e20da61e6d",
           "counts": {
-            "esri": 49,
+            "esri": 47,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 299,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -26935,11 +27165,6 @@
               "t": "이름 *",
               "src": "machine",
               "h": "a8770f2d4d18"
-            },
-            "fromLabel": {
-              "t": "이름 *",
-              "src": "machine",
-              "h": "3f66052a107e"
             },
             "sliderLabel": {
               "t": "날짜 슬라이더",
@@ -27696,6 +27921,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "모든 것",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "모든 것 {n} 여기에 만들어진 장? 이것은 undone일 수 없습니다.",
               "src": "machine",
@@ -27781,6 +28011,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "기타",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "사진 촬영 {i} 이름 * {n}·",
               "src": "machine",
@@ -27805,6 +28040,11 @@
               "t": "사진이 찍을 수 없습니다.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "한국어",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "· {s} 전체 타임 라인의 두 번째 WebM : 캡션 스트립의 날짜와 장과 각 단계에서지도. 지도는 기록하는 동안 작동합니다.",
@@ -28379,14 +28619,14 @@
           }
         },
         "lt": {
-          "file": "effba4413d76",
+          "file": "b3c4e008e6b5",
           "counts": {
-            "esri": 46,
-            "esri-check": 6,
+            "esri": 44,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -29201,6 +29441,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Pašalinti visus",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Pašalinti visus {n} Čia skyrius? To negalima panaikinti.",
               "src": "machine",
@@ -29286,6 +29531,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Stabdyti",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Fotografavimas {i} iš {n}...",
               "src": "machine",
@@ -29310,6 +29560,11 @@
               "t": "Negalima fotografuoti.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Vaizdo įrašas",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} antrasis WebM visą laiko juostą: žemėlapis kiekviename žingsnyje su data ir skyriuje antraštės juostos. Žemėlapis groja, o įrašinėja.",
@@ -29884,14 +30139,14 @@
           }
         },
         "lv": {
-          "file": "89e8b0bfc025",
+          "file": "0619a6050c2f",
           "counts": {
-            "esri": 49,
+            "esri": 47,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 299,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -30706,6 +30961,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Izmest visu",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Izmest visu {n} Šeit veidotas nodaļas? To nevar atsaukt.",
               "src": "machine",
@@ -30790,6 +31050,11 @@
               "t": "Viens .html fails, kas spēlē jebkurā pārlūkprogrammā: bultiņas, lai pārvietotos, S piezīmes, P drukāt PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Apturēt",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Uzņemšana {i} skaits * {n}...",
@@ -31394,14 +31659,14 @@
           }
         },
         "no": {
-          "file": "efc00b3eca79",
+          "file": "14ad20483e59",
           "counts": {
-            "esri": 49,
+            "esri": 46,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 300,
+            "machine": 303,
             "stale": 0,
             "missing": 0
           },
@@ -31475,6 +31740,11 @@
               "t": "Splitterposisjon",
               "src": "machine",
               "h": "b8a8c9bd17f3"
+            },
+            "pause": {
+              "t": "Paus",
+              "src": "machine",
+              "h": "781961bc81c2"
             },
             "stepBack": {
               "t": "Tilbake ett steg",
@@ -32221,6 +32491,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Fjern alle",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Fjern alle {n} Kapittel laget her? Dette kan ikke angres.",
               "src": "machine",
@@ -32305,6 +32580,11 @@
               "t": "En .html-fil som spiller i enhver nettleser: piler å flytte, S for notater, P å skrive ut til PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Stopp",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Ta bilde {i} av {n}...",
@@ -32911,12 +33191,12 @@
         "nl": {
           "file": "51c3e0074888",
           "counts": {
-            "esri": 49,
-            "esri-check": 2,
+            "esri": 48,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 299,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -33731,6 +34011,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Alles verwijderen",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Alles verwijderen {n} Heb je hier hoofdstukken gemaakt? Dit kan niet ongedaan worden gemaakt.",
               "src": "machine",
@@ -33815,6 +34100,11 @@
               "t": "Een .html bestand dat speelt in elke browser: pijlen te verplaatsen, S voor notities, P om af te drukken naar PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Stoppen",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Foto maken {i} van {n}...",
@@ -34419,14 +34709,14 @@
           }
         },
         "pl": {
-          "file": "239aa3ebfc1e",
+          "file": "91d22cb3100d",
           "counts": {
-            "esri": 46,
+            "esri": 43,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 299,
+            "machine": 302,
             "stale": 0,
             "missing": 0
           },
@@ -35246,6 +35536,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Usuń wszystkie",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Usuń wszystkie {n} Rozdziały wykonane tutaj? Tego nie da się cofnąć.",
               "src": "machine",
@@ -35331,6 +35626,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Stop",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Zdjęcie {i} z {n}...",
               "src": "machine",
@@ -35355,6 +35655,11 @@
               "t": "Żadnych zdjęć.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Wideo",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} druga WebM całej osi czasu: mapa na każdym kroku z datą i rozdziałem na pasku napisy. Mapa gra, podczas gdy nagrywa.",
@@ -35929,14 +36234,14 @@
           }
         },
         "pt-br": {
-          "file": "79968c914405",
+          "file": "be3d00689c32",
           "counts": {
-            "esri": 49,
+            "esri": 46,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 300,
+            "machine": 303,
             "stale": 0,
             "missing": 0
           },
@@ -36756,6 +37061,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Remova tudo.",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Remova tudo. {n} Capítulos feitos aqui? Isso não pode ser desfeito.",
               "src": "machine",
@@ -36846,6 +37156,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Pare.",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Tirando fotos. {i} de {n}...",
               "src": "machine",
@@ -36870,6 +37185,11 @@
               "t": "Nenhuma foto pode ser tirada.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Vídeo",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} Segundo WebM de toda a linha do tempo: o mapa a cada passo com a data e capítulo em uma faixa de legenda. O mapa toca enquanto grava.",
@@ -37444,14 +37764,14 @@
           }
         },
         "pt-pt": {
-          "file": "c4b24f32541b",
+          "file": "8318252393be",
           "counts": {
-            "esri": 47,
-            "esri-check": 3,
+            "esri": 43,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 300,
+            "machine": 303,
             "stale": 0,
             "missing": 0
           },
@@ -38271,6 +38591,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Remover todos",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Remover todos {n} Capítulos feitos aqui? Isto não pode ser desfeito.",
               "src": "machine",
@@ -38361,6 +38686,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Parar",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "A tirar uma fotografia {i} de {n}...",
               "src": "machine",
@@ -38385,6 +38715,11 @@
               "t": "Nenhuma fotografia pode ser tirada.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Vídeo",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} segundo WebM de toda a linha do tempo: o mapa em cada passo com a data e capítulo em uma faixa de legenda. O mapa toca enquanto grava.",
@@ -38959,14 +39294,14 @@
           }
         },
         "ro": {
-          "file": "6442e86ad8bf",
+          "file": "49c4fc1037f8",
           "counts": {
-            "esri": 45,
+            "esri": 43,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 300,
+            "machine": 302,
             "stale": 0,
             "missing": 0
           },
@@ -39786,6 +40121,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Elimină toate",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Elimină toate {n} Capitole făcute aici? Asta nu poate fi anulată.",
               "src": "machine",
@@ -39870,6 +40210,11 @@
               "t": "Un fișier .html care joacă în orice browser: săgeți pentru a muta, S pentru note, P pentru a imprima pe PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Stop",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Fac poze {i} din {n}...",
@@ -40474,14 +40819,14 @@
           }
         },
         "ru": {
-          "file": "14c45508a5a4",
+          "file": "c16325454e63",
           "counts": {
-            "esri": 45,
-            "esri-check": 7,
+            "esri": 43,
+            "esri-check": 6,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -41296,6 +41641,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Удалить все",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Удалить все {n} Главы сделаны здесь? Это нельзя отменить.",
               "src": "machine",
@@ -41381,6 +41731,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Стоп!",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Фотографировать {i} из {n}...",
               "src": "machine",
@@ -41405,6 +41760,11 @@
               "t": "Фотографировать нельзя.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Видео",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "А. {s} Второй WebM всей временной шкалы: карта на каждом шаге с датой и главой на полосе подписи. Карта проходит, пока она записывает.",
@@ -41979,14 +42339,14 @@
           }
         },
         "sk": {
-          "file": "b4b781694564",
+          "file": "8d18cedb38d5",
           "counts": {
-            "esri": 45,
-            "esri-check": 6,
+            "esri": 44,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 299,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -42801,6 +43161,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Odstrániť všetko",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Odstrániť všetko {n} Tu vytvorené kapitoly? Toto sa nedá zrušiť.",
               "src": "machine",
@@ -42885,6 +43250,11 @@
               "t": "Jeden súbor .html, ktorý hrá v každom prehliadači: šípky pre pohyb, S pre poznámky, P pre tlač do PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Stop",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Fotenie {i} z {n}...",
@@ -43489,14 +43859,14 @@
           }
         },
         "sl": {
-          "file": "b56093cb0b2f",
+          "file": "3a6b59ba8f48",
           "counts": {
-            "esri": 49,
-            "esri-check": 3,
+            "esri": 47,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -44311,6 +44681,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Odstrani vse",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Odstrani vse {n} Poglavja tukaj? Tega ni mogoče popraviti.",
               "src": "machine",
@@ -44396,6 +44771,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Ustavi",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Slikanje {i} o {n}...",
               "src": "machine",
@@ -44420,6 +44800,11 @@
               "t": "Ni mogoče fotografirati.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} drugi WebM celotne časovnice: zemljevid na vsakem koraku z datumom in poglavjem na naslovnem traku. Zemljevid deluje, medtem ko snema.",
@@ -44994,14 +45379,14 @@
           }
         },
         "sr": {
-          "file": "dbefe0363bf6",
+          "file": "d956d83f0ca2",
           "counts": {
-            "esri": 49,
+            "esri": 46,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -45816,6 +46201,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Ukloni sve",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Uklonite sva {n} poglavlja napravljena ovde? Ovo se ne može poništiti.",
               "src": "machine",
@@ -45901,6 +46291,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Stani.",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Slikanje {i} {n}...",
               "src": "machine",
@@ -45925,6 +46320,11 @@
               "t": "Nema slikanja.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Video",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} drugi WebM cele vremenske linije: mapa na svakom koraku sa datumom i poglavljem na naslovnoj traci. Mapa se provlači dok snima.",
@@ -46501,12 +46901,12 @@
         "sv": {
           "file": "999e2c5ec027",
           "counts": {
-            "esri": 49,
+            "esri": 47,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 300,
+            "machine": 302,
             "stale": 0,
             "missing": 0
           },
@@ -47326,6 +47726,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Ta bort alla",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Ta bort alla {n} Kapitel gjorda här? Detta kan inte vara ogjort.",
               "src": "machine",
@@ -47410,6 +47815,11 @@
               "t": "En .html-fil som spelar i någon webbläsare: pilar att flytta, S för anteckningar, P för att skriva ut till PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Stoppa",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Ta bild {i} av {n}......",
@@ -48016,12 +48426,12 @@
         "th": {
           "file": "5fd01b4ef481",
           "counts": {
-            "esri": 52,
+            "esri": 49,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -48836,6 +49246,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "ลบทั้งหมด",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "ลบทั้งหมด {n} บททําที่นี่? นี่ไม่สามารถยกเลิกได้",
               "src": "machine",
@@ -48921,6 +49336,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "หยุด",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "ถ่ายภาพ {i} ของ {n}...",
               "src": "machine",
@@ -48945,6 +49365,11 @@
               "t": "ถ่ายรูปไม่ได้",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "วิดีโอ",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} เว็บเอ็มที่สองของไทม์ไลน์ทั้งหมด: แผนที่แต่ละขั้นที่มีวันที่และบทบนแถบคําบรรยายภาพ แผนที่เล่นผ่านในขณะที่มันบันทึก",
@@ -49519,14 +49944,14 @@
           }
         },
         "tr": {
-          "file": "48ace1c1ac79",
+          "file": "a258be766909",
           "counts": {
-            "esri": 48,
+            "esri": 46,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 300,
+            "machine": 302,
             "stale": 0,
             "missing": 0
           },
@@ -50346,6 +50771,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Her şeyi kaldır",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Her şeyi kaldır {n} bölümler burada yapıldı mı? Bu geri alınmaz.",
               "src": "machine",
@@ -50430,6 +50860,11 @@
               "t": "Herhangi bir tarayıcıda oynayan bir .html dosyası: notlar için S, PDF'ye baskı yapmak için.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Dur Dur Dur Dur Dur",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Resim yapmak {i} Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of {n}...",
@@ -51034,14 +51469,14 @@
           }
         },
         "zh-cn": {
-          "file": "1c2fe9e311d0",
+          "file": "e747700c0eb4",
           "counts": {
-            "esri": 51,
+            "esri": 48,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -51856,6 +52291,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "删除全部",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "删除全部 {n} 这里的章节? 这一点是无法消除的。",
               "src": "machine",
@@ -51941,6 +52381,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "停下来",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "拍照 {i} 页:1 {n}. . . . ....",
               "src": "machine",
@@ -51965,6 +52410,11 @@
               "t": "无法拍照 。",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "视频",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "页:1 {s} 整个时间段的第二个WebM:每一步的地图与日期和标题条上的章节。 地图记录时会播放",
@@ -52539,14 +52989,14 @@
           }
         },
         "uk": {
-          "file": "d3468b8426c0",
+          "file": "f986cefa9d38",
           "counts": {
-            "esri": 49,
-            "esri-check": 3,
+            "esri": 45,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -53361,6 +53811,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Видалити всі",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Видалити всі {n} Український переклад І. Огієнка Це не може бути неоновим.",
               "src": "machine",
@@ -53446,6 +53901,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "Зареєструватися",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "Взяти картину {i} з {n}...",
               "src": "machine",
@@ -53470,6 +53930,11 @@
               "t": "Немає зображень можна прийняти.",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "Відео",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "Р {s} другий WebM всього часу: карта на кожному кроці з датою і главою на смужку захоплення. Карта грає в той час як вона записів.",
@@ -54044,14 +54509,14 @@
           }
         },
         "vi": {
-          "file": "0c6ef671aa20",
+          "file": "b8f2f9a495ea",
           "counts": {
-            "esri": 50,
+            "esri": 48,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 299,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -54866,6 +55331,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "Gỡ bỏ hết",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "Gỡ bỏ hết {n} Chương được viết ở đây? Chuyện này không thể thay đổi được.",
               "src": "machine",
@@ -54950,6 +55420,11 @@
               "t": "Một tập tin .html chơi trong bất kỳ trình duyệt: mũi tên cần di chuyển, S cho ghi chú, P để in cho PDF.",
               "src": "machine",
               "h": "ee36d673dd73"
+            },
+            "deckCancel": {
+              "t": "Dừng",
+              "src": "machine",
+              "h": "9e253470c876"
             },
             "deckProgress": {
               "t": "Chụp ảnh {i} Kho {n}...",
@@ -55556,12 +56031,12 @@
         "zh-hk": {
           "file": "54f2a95ecb26",
           "counts": {
-            "esri": 51,
+            "esri": 48,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -56376,6 +56851,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "全部移除",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "全部移除 {n} 這裡的章节? 這無法解除 。",
               "src": "machine",
@@ -56461,6 +56941,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "停止",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "拍照 {i} 四, {n}...",
               "src": "machine",
@@ -56485,6 +56970,11 @@
               "t": "不能拍照。",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "影片",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} 整個時間線的第二個 WebM: 每一步的地圖, 以及日期和章節的標題 。 地圖在記錄時會播放",
@@ -57061,12 +57551,12 @@
         "zh-tw": {
           "file": "081c279551aa",
           "counts": {
-            "esri": 50,
+            "esri": 47,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 298,
+            "machine": 301,
             "stale": 0,
             "missing": 0
           },
@@ -57881,6 +58371,11 @@
               "src": "machine",
               "h": "9c1b7dc93bab"
             },
+            "storyClear": {
+              "t": "全部移除",
+              "src": "machine",
+              "h": "4100ef4df528"
+            },
             "storyClearConfirm": {
               "t": "全部移除 {n} 這裡的章节? 這無法解除 。",
               "src": "machine",
@@ -57966,6 +58461,11 @@
               "src": "machine",
               "h": "ee36d673dd73"
             },
+            "deckCancel": {
+              "t": "停止",
+              "src": "machine",
+              "h": "9e253470c876"
+            },
             "deckProgress": {
               "t": "拍照 {i} 四, {n}...",
               "src": "machine",
@@ -57990,6 +58490,11 @@
               "t": "不能拍照。",
               "src": "machine",
               "h": "fd8552e28cf3"
+            },
+            "video": {
+              "t": "影片",
+              "src": "machine",
+              "h": "bc17c1f0179a"
             },
             "videoHint": {
               "t": "A {s} 整個時間線的第二個 WebM: 每一步的地圖, 以及日期和章節的標題 。 地圖在記錄時會播放",
@@ -58808,14 +59313,14 @@
       },
       "locales": {
         "ar": {
-          "file": "39c2f99f83a1",
+          "file": "02f7139a397d",
           "counts": {
-            "esri": 32,
-            "esri-check": 5,
+            "esri": 34,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -58824,6 +59329,11 @@
               "t": "آلة الزمن تقود طبقات هذه الخريطة",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "النطاق الزمني",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "خطوة سلة",
@@ -59818,14 +60328,14 @@
           }
         },
         "bg": {
-          "file": "cdfb4025bfa0",
+          "file": "462b5e2d1daf",
           "counts": {
-            "esri": 36,
+            "esri": 35,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -59834,6 +60344,11 @@
               "t": "Машината на времето управлява слоевете на тази карта.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Времеви интервал",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Стъпка на плъзгача",
@@ -60828,16 +61343,16 @@
           }
         },
         "bs": {
-          "file": "6df5d8d246c0",
+          "file": "9d67cd2e5444",
           "counts": {
-            "esri": 35,
+            "esri": 34,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 19,
             "stale": 0,
-            "missing": 181
+            "missing": 182
           },
           "entries": {
             "granularity": {
@@ -60940,12 +61455,12 @@
         "ca": {
           "file": "731d81645779",
           "counts": {
-            "esri": 34,
+            "esri": 33,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 201,
+            "machine": 202,
             "stale": 0,
             "missing": 0
           },
@@ -60954,6 +61469,11 @@
               "t": "La màquina del temps condueix les capes d' aquest mapa.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Interval de temps",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Pas de desplaçament",
@@ -61958,14 +62478,14 @@
           }
         },
         "cs": {
-          "file": "020ed12d74f2",
+          "file": "d74a37db7cf9",
           "counts": {
-            "esri": 33,
-            "esri-check": 2,
+            "esri": 32,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 201,
+            "machine": 203,
             "stale": 0,
             "missing": 0
           },
@@ -61974,6 +62494,11 @@
               "t": "Time Machine řídí vrstvy této mapy.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Časový rozsah",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Posuvný krok",
@@ -62004,6 +62529,11 @@
               "t": "Day, Month a Year tlačítka nad posuvníkem. Datum, kdy jsou na, se uchovává při výměně.",
               "src": "machine",
               "h": "88f97a2c5c4e"
+            },
+            "startDate": {
+              "t": "Start",
+              "src": "machine",
+              "h": "952f375412e8"
             },
             "startDateHint": {
               "t": "Zanechat prázdné začít na nejstarší datum v datech.",
@@ -62980,12 +63510,12 @@
         "da": {
           "file": "df8ad1d4f7bb",
           "counts": {
-            "esri": 33,
+            "esri": 32,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 202,
+            "machine": 203,
             "stale": 0,
             "missing": 0
           },
@@ -62994,6 +63524,11 @@
               "t": "Time Machine driver lag af dette kort.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Tidsinterval",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Slider trin",
@@ -64003,14 +64538,14 @@
           }
         },
         "de": {
-          "file": "99c37afe3e0a",
+          "file": "0d5779fb21eb",
           "counts": {
-            "esri": 33,
+            "esri": 32,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 201,
+            "machine": 202,
             "stale": 0,
             "missing": 0
           },
@@ -64019,6 +64554,11 @@
               "t": "Time Machine steuert die Schichten dieser Karte.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Zeitbereich",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Schieberstufe",
@@ -65023,14 +65563,14 @@
           }
         },
         "el": {
-          "file": "929e639f3f63",
+          "file": "929bd2ca9260",
           "counts": {
-            "esri": 34,
+            "esri": 33,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -65039,6 +65579,11 @@
               "t": "Η Μηχανή του Χρόνου οδηγεί τα στρώματα αυτού του χάρτη.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Χρονικό εύρος",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Βήμα κύλισης",
@@ -66035,12 +66580,12 @@
         "es": {
           "file": "fc9b69e830e6",
           "counts": {
-            "esri": 32,
+            "esri": 31,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 200,
+            "machine": 201,
             "stale": 0,
             "missing": 0
           },
@@ -66049,6 +66594,11 @@
               "t": "Time Machine conduce las capas de este mapa.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Rango de tiempo",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Slider step",
@@ -67050,12 +67600,12 @@
         "et": {
           "file": "47d272ca1f0c",
           "counts": {
-            "esri": 35,
+            "esri": 34,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 200,
+            "machine": 201,
             "stale": 0,
             "missing": 0
           },
@@ -67064,6 +67614,11 @@
               "t": "Ajamasin juhib selle kaardi kihte.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Ajavahemik",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Liuguri samm",
@@ -68065,12 +68620,12 @@
         "fi": {
           "file": "9c7635046b95",
           "counts": {
-            "esri": 36,
+            "esri": 35,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -68079,6 +68634,11 @@
               "t": "Aikakone ajaa tämän kartan kerroksia.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Aikaväli",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Liukuportaat",
@@ -69073,14 +69633,14 @@
           }
         },
         "fr": {
-          "file": "b6f61e7e3533",
+          "file": "3d54dc9dd606",
           "counts": {
-            "esri": 32,
+            "esri": 31,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 203,
+            "machine": 204,
             "stale": 0,
             "missing": 0
           },
@@ -69089,6 +69649,11 @@
               "t": "Time Machine conduit les couches de cette carte.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Durée",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Étape slider",
@@ -70103,14 +70668,14 @@
           }
         },
         "he": {
-          "file": "9b6b8c7073da",
+          "file": "2e6c84fca2c5",
           "counts": {
-            "esri": 36,
-            "esri-check": 1,
+            "esri": 34,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -70119,6 +70684,11 @@
               "t": "מכונת זמן מניעה את השכבות של המפה.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "טווח הזמן",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "צעד שקוף",
@@ -71113,14 +71683,14 @@
           }
         },
         "hr": {
-          "file": "a4cdbf672de2",
+          "file": "622c84161cf9",
           "counts": {
-            "esri": 35,
+            "esri": 34,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 200,
+            "machine": 201,
             "stale": 0,
             "missing": 0
           },
@@ -71129,6 +71699,11 @@
               "t": "Vremenski stroj pokreće slojeve ove karte.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Vremenski opseg",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Korak klizača",
@@ -72130,12 +72705,12 @@
         "hu": {
           "file": "6704f78bfbe7",
           "counts": {
-            "esri": 35,
-            "esri-check": 1,
+            "esri": 33,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 200,
+            "machine": 201,
             "stale": 0,
             "missing": 0
           },
@@ -72144,6 +72719,11 @@
               "t": "Az Időgép vezeti a térkép rétegeit.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Időtartomány",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Csúszós lépés",
@@ -73143,14 +73723,14 @@
           }
         },
         "id": {
-          "file": "a0ea53aec966",
+          "file": "12a261d77452",
           "counts": {
-            "esri": 33,
-            "esri-check": 1,
+            "esri": 31,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 202,
+            "machine": 203,
             "stale": 0,
             "missing": 0
           },
@@ -73159,6 +73739,11 @@
               "t": "Mesin Waktu drive lapisan peta ini.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Jangkauan waktu",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Langkah slider",
@@ -74168,14 +74753,14 @@
           }
         },
         "it": {
-          "file": "d0b792c3b635",
+          "file": "cacefd50f7a8",
           "counts": {
-            "esri": 35,
-            "esri-check": 2,
+            "esri": 33,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -74184,6 +74769,11 @@
               "t": "Time Machine guida gli strati di questa mappa.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Gamma di tempo",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Fase di scorrimento",
@@ -75180,12 +75770,12 @@
         "ja": {
           "file": "2caa129642e1",
           "counts": {
-            "esri": 36,
+            "esri": 35,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -75194,6 +75784,11 @@
               "t": "Time Machineは、このマップのレイヤーを駆動します。",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "時間範囲",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "スライダーステップ",
@@ -76190,12 +76785,12 @@
         "ko": {
           "file": "c59ad2a10a68",
           "counts": {
-            "esri": 36,
+            "esri": 35,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -76204,6 +76799,11 @@
               "t": "Time Machine은이 맵의 레이어를 구동합니다.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "시간 범위",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "슬라이더 단계",
@@ -77198,14 +77798,14 @@
           }
         },
         "lt": {
-          "file": "a09fa66a6ccc",
+          "file": "c303a9fba23b",
           "counts": {
-            "esri": 35,
-            "esri-check": 2,
+            "esri": 31,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -77214,6 +77814,11 @@
               "t": "Laiko mašina vairuoja šio žemėlapio sluoksnius.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Laiko intervalas",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Slider žingsnis",
@@ -78208,14 +78813,14 @@
           }
         },
         "lv": {
-          "file": "2724bcdc9211",
+          "file": "fbe553c6c6a7",
           "counts": {
-            "esri": 32,
+            "esri": 31,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -78224,6 +78829,11 @@
               "t": "Laika mašīna vada šīs kartes slāņus.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Laika diapazons",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Slīdņa solis",
@@ -79218,14 +79828,14 @@
           }
         },
         "no": {
-          "file": "d2edbafd0ec7",
+          "file": "547d6dbbab74",
           "counts": {
-            "esri": 34,
+            "esri": 33,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 201,
+            "machine": 202,
             "stale": 0,
             "missing": 0
           },
@@ -79234,6 +79844,11 @@
               "t": "Time Machine driver lagene på dette kartet.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Tidsområde",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Slidersteg",
@@ -80238,14 +80853,14 @@
           }
         },
         "nl": {
-          "file": "4f84371ec206",
+          "file": "892cd1d9a929",
           "counts": {
-            "esri": 34,
+            "esri": 32,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 200,
+            "machine": 202,
             "stale": 0,
             "missing": 0
           },
@@ -80254,6 +80869,11 @@
               "t": "Time Machine bestuurt de lagen van deze kaart.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Tijdbereik",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Schuifstap",
@@ -80294,6 +80914,11 @@
               "t": "Laat leeg om te beginnen op de oudste datum in de data.",
               "src": "machine",
               "h": "c08c720a524c"
+            },
+            "endDate": {
+              "t": "Einde",
+              "src": "machine",
+              "h": "a2bb9d34b8a1"
             },
             "endDateHint": {
               "t": "Laat leeg voor vandaag.",
@@ -81253,14 +81878,14 @@
           }
         },
         "pl": {
-          "file": "4741041e65f3",
+          "file": "565a489037a6",
           "counts": {
-            "esri": 34,
-            "esri-check": 2,
+            "esri": 32,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 200,
+            "machine": 201,
             "stale": 0,
             "missing": 0
           },
@@ -81269,6 +81894,11 @@
               "t": "Time Machine napędza warstwy tej mapy.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Zakres czasowy",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Stopień suwaka",
@@ -82270,12 +82900,12 @@
         "pt-br": {
           "file": "82b41a26ba58",
           "counts": {
-            "esri": 34,
+            "esri": 33,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 201,
+            "machine": 202,
             "stale": 0,
             "missing": 0
           },
@@ -82284,6 +82914,11 @@
               "t": "A Máquina do Tempo dirige as camadas deste mapa.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Intervalo de tempo",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Passo deslizante",
@@ -83290,12 +83925,12 @@
         "pt-pt": {
           "file": "544fb9354a93",
           "counts": {
-            "esri": 34,
+            "esri": 33,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 201,
+            "machine": 202,
             "stale": 0,
             "missing": 0
           },
@@ -83304,6 +83939,11 @@
               "t": "Time Machine conduz as camadas deste mapa.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Intervalo de tempo",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Passo da barra deslizante",
@@ -84308,14 +84948,14 @@
           }
         },
         "ro": {
-          "file": "da7e430eb312",
+          "file": "a52a95dd87f1",
           "counts": {
-            "esri": 32,
-            "esri-check": 2,
+            "esri": 30,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 202,
+            "machine": 203,
             "stale": 0,
             "missing": 0
           },
@@ -84324,6 +84964,11 @@
               "t": "Time Machine conduce straturile acestei hărţi.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Intervalul de timp",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Pas slider",
@@ -85335,12 +85980,12 @@
         "ru": {
           "file": "b78d977e4869",
           "counts": {
-            "esri": 36,
+            "esri": 35,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -85349,6 +85994,11 @@
               "t": "Машина времени управляет слоями этой карты.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Временной диапазон",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Скользящий шаг",
@@ -86343,14 +86993,14 @@
           }
         },
         "sk": {
-          "file": "be3bc0500f3d",
+          "file": "9f4e938d017d",
           "counts": {
-            "esri": 31,
-            "esri-check": 4,
+            "esri": 29,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 201,
+            "machine": 202,
             "stale": 0,
             "missing": 0
           },
@@ -86359,6 +87009,11 @@
               "t": "Stroj času riadi vrstvy tejto mapy.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Časový rozsah",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Posuvník",
@@ -87363,14 +88018,14 @@
           }
         },
         "sl": {
-          "file": "70d909f47917",
+          "file": "9cf4fd43e75c",
           "counts": {
-            "esri": 36,
+            "esri": 35,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -87379,6 +88034,11 @@
               "t": "Časovni stroj poganja plasti tega zemljevida.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Časovni okvir",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Drsnik korak",
@@ -88373,14 +89033,14 @@
           }
         },
         "sr": {
-          "file": "029cc5526004",
+          "file": "c65c3af05c69",
           "counts": {
-            "esri": 33,
+            "esri": 32,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 201,
+            "machine": 202,
             "stale": 0,
             "missing": 0
           },
@@ -88389,6 +89049,11 @@
               "t": "Vremenska mašina pokreæe slojeve ove mape.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Vremenski opseg",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Korak klizača",
@@ -89395,12 +90060,12 @@
         "sv": {
           "file": "8a9bc3b95171",
           "counts": {
-            "esri": 31,
-            "esri-check": 1,
+            "esri": 29,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 204,
+            "machine": 205,
             "stale": 0,
             "missing": 0
           },
@@ -89409,6 +90074,11 @@
               "t": "Time Machine kör skikten på denna karta.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Tidsintervall",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Slider steg",
@@ -90428,14 +91098,14 @@
           }
         },
         "th": {
-          "file": "1d6dcb995006",
+          "file": "8994797de5c4",
           "counts": {
-            "esri": 30,
-            "esri-check": 7,
+            "esri": 33,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -90444,6 +91114,11 @@
               "t": "ไทม์แมชชีนขับเคลื่อนชั้นของแผนที่นี้",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "ช่วงเวลา",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "ขั้นบันไดเลื่อน",
@@ -91440,12 +92115,12 @@
         "tr": {
           "file": "4e272d2b5478",
           "counts": {
-            "esri": 34,
+            "esri": 33,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 200,
+            "machine": 201,
             "stale": 0,
             "missing": 0
           },
@@ -91454,6 +92129,11 @@
               "t": "Time Machine bu haritanın katmanlarını kullanıyor.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Zaman aralığı",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Slider adım adım",
@@ -92455,12 +93135,12 @@
         "zh-cn": {
           "file": "fb6bba5a35b0",
           "counts": {
-            "esri": 36,
+            "esri": 35,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -92469,6 +93149,11 @@
               "t": "时机驱动此地图的层.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "时间范围",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "滑动步",
@@ -93463,14 +94148,14 @@
           }
         },
         "uk": {
-          "file": "cf3c5ebe9901",
+          "file": "36929a2ad85b",
           "counts": {
-            "esri": 36,
+            "esri": 35,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -93479,6 +94164,11 @@
               "t": "Час машини приводить шари цієї карти.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Часовий діапазон",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "павук крок",
@@ -94475,12 +95165,12 @@
         "vi": {
           "file": "d1b5abd04eb8",
           "counts": {
-            "esri": 36,
+            "esri": 35,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -94489,6 +95179,11 @@
               "t": "Máy thời gian điều khiển các lớp của bản đồ này.",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "Khoảng thời gian",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "Bước Trượt",
@@ -95485,12 +96180,12 @@
         "zh-hk": {
           "file": "9719cc8865db",
           "counts": {
-            "esri": 36,
+            "esri": 35,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -95499,6 +96194,11 @@
               "t": "時空機驱动此地圖的層次 。",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "時間範圍",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "滑動步",
@@ -96495,12 +97195,12 @@
         "zh-tw": {
           "file": "9719cc8865db",
           "counts": {
-            "esri": 36,
+            "esri": 35,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 199,
+            "machine": 200,
             "stale": 0,
             "missing": 0
           },
@@ -96509,6 +97209,11 @@
               "t": "時空機驱动此地圖的層次 。",
               "src": "machine",
               "h": "4f8142a38a31"
+            },
+            "secRange": {
+              "t": "時間範圍",
+              "src": "machine",
+              "h": "22cd3c65b98a"
             },
             "granularity": {
               "t": "滑動步",

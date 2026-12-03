@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Velg kart",
         selectMapHint: "Time Machine driver lagene på dette kartet.",
-        secRange: "Tidsrom",
+        secRange: "Tidsområde",
         granularity: "Slidersteg",
         granularityHint: "Hvor langt man merker på glidebryteren beveger seg når widgeten åpnes.",
         stepSize: "Enheter per notch",

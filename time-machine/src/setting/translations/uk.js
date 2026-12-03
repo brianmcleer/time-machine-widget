@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Вибрати карту",
         selectMapHint: "Час машини приводить шари цієї карти.",
-        secRange: "Діапазон часу",
+        secRange: "Часовий діапазон",
         granularity: "павук крок",
         granularityHint: "Наскільки один ничок на слайдер рухається, коли відкриється віджет.",
         stepSize: "Агрегати на ніші",

@@ -185,7 +185,7 @@ System.register([], function (e) {
         brandText: "لون النص",
         brandMuted: "لون النص الثانوي",
         brandAccent: "اللون الراقص",
-        brandTheme: "سمة",
+        brandTheme: "النسق",
         brandHex: "كرمز لون",
         brandBadColor: "ليس لونًا يعرفه (المُستذئب)",
         brandLowContrast: "نص على البطاقة يقرأ في {r} إلى 1؛ 4-5 إلى 1 هو أرض غرفة.",

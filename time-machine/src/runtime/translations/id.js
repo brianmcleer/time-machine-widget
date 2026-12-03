@@ -219,7 +219,7 @@ System.register([], function (e) {
         deckIntro: "Satu slide per bab ({n}): peta pada tanggal itu, judul, teks, dan catatan sebagai catatan pembicara, dalam satu berkas yang dimainkan dalam browser apapun. Peta ini berjalan melalui setiap bab untuk mengambil gambar; biarkan saja sementara itu.",
         deckHtml: "Tampilan Web",
         deckHtmlHint: "Satu berkas .html yang diputar dalam peramban: panah untuk memindahkan, S untuk catatan, P untuk mencetak ke PDF.",
-        deckCancel: "Hentikan",
+        deckCancel: "Berhenti",
         deckProgress: "Mengambil gambar {i} dari {n}...",
         deckCaption: "{n} fitur tanggal ini {unit}",
         deckDone: "Slides siap: {n} Bab diunduh.",

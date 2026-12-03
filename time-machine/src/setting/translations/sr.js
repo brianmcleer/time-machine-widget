@@ -155,7 +155,7 @@ System.register([], function (e) {
         chapterMotionHint: "Sporo zumiranje ili izlazak dok se poglavlje drži.",
         chapterMotionOne: "Kamera u pokretu.",
         motionDefault: "Kao što je postavljeno iznad",
-        motionNone: "Nijedan",
+        motionNone: "Ništa",
         motionZoomIn: "Полако увећањеQShortcut",
         motionZoomOut: "Sporo zumiranje",
         presentMinutes: "Planirana dužina (minuti)",

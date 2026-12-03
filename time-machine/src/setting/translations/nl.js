@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Kaart selecteren",
         selectMapHint: "Time Machine bestuurt de lagen van deze kaart.",
-        secRange: "Tijdsbereik",
+        secRange: "Tijdbereik",
         granularity: "Schuifstap",
         granularityHint: "Hoe ver een inkeping op de schuifregelaar beweegt wanneer het widget opent.",
         stepSize: "Eenheden per inkeping",
@@ -17,7 +17,7 @@ System.register([], function (e) {
         granYear: "Jaar",
         startDate: "Begin",
         startDateHint: "Laat leeg om te beginnen op de oudste datum in de data.",
-        endDate: "Eind",
+        endDate: "Einde",
         endDateHint: "Laat leeg voor vandaag.",
         defaultDate: "Opent op",
         defaultDateHint: "Laat leeg om te openen aan het einde van het bereik.",

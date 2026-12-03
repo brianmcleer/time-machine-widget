@@ -155,7 +155,7 @@ System.register([], function (e) {
         chapterMotionHint: "Ein langsamer Zoom in oder aus, während das Kapitel hält. Ein Kapitel kann sich selbst bestimmen.",
         chapterMotionOne: "Kamerabewegung",
         motionDefault: "Wie oben angegeben",
-        motionNone: "Keine",
+        motionNone: "Kein",
         motionZoomIn: "Langsamer Zoom in",
         motionZoomOut: "Langsamer Zoom raus",
         presentMinutes: "Geplante Länge (Minuten)",

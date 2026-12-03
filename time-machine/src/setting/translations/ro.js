@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Selectare hartă",
         selectMapHint: "Time Machine conduce straturile acestei hărţi.",
-        secRange: "Interval de timp",
+        secRange: "Intervalul de timp",
         granularity: "Pas slider",
         granularityHint: "Cât de departe o crestătură pe slider se mișcă atunci când widget-ul se deschide.",
         stepSize: "Unități per crestătură",

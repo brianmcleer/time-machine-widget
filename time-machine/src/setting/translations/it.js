@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Seleziona mappa",
         selectMapHint: "Time Machine guida gli strati di questa mappa.",
-        secRange: "Intervallo temporale",
+        secRange: "Gamma di tempo",
         granularity: "Fase di scorrimento",
         granularityHint: "Fino a che punto una tacca sul cursore si muove quando il widget si apre.",
         stepSize: "Unità per tacca",
@@ -44,7 +44,7 @@ System.register([], function (e) {
         allowCompareHint: "Due date affiancate da un divisore sulla mappa.",
         allowPlay: "Giocare pulsante",
         playInterval: "Velocità di gioco (ms per passo)",
-        secLayers: "Layer",
+        secLayers: "Livelli",
         layerChoice: "Quali strati seguono il cursore",
         layerChoiceAll: "Ogni strato che ha un campo data",
         layerChoicePick: "Solo gli strati che scelgo",

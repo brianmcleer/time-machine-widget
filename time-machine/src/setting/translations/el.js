@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Επιλέξτε χάρτη",
         selectMapHint: "Η Μηχανή του Χρόνου οδηγεί τα στρώματα αυτού του χάρτη.",
-        secRange: "Εύρος χρόνου",
+        secRange: "Χρονικό εύρος",
         granularity: "Βήμα κύλισης",
         granularityHint: "Πόσο μακριά μια εγκοπή στο κύλιση κινείται όταν το widget ανοίγει.",
         stepSize: "Μονάδες ανά εγκοπή",
@@ -44,7 +44,7 @@ System.register([], function (e) {
         allowCompareHint: "Δύο ημερομηνίες δίπλα δίπλα πίσω από ένα διαχωριστικό στο χάρτη.",
         allowPlay: "Κουμπί αναπαραγωγής",
         playInterval: "Ταχύτητα παιχνιδιού (ms ανά βήμα)",
-        secLayers: "Θεματικά επίπεδα",
+        secLayers: "Θεμ. επίπ",
         layerChoice: "Ποια στρώματα ακολουθούν την κύλιση",
         layerChoiceAll: "Κάθε στρώμα που έχει ένα πεδίο ημερομηνίας",
         layerChoicePick: "Μόνο τα στρώματα που επιλέγω",

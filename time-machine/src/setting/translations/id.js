@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Pilih Peta",
         selectMapHint: "Mesin Waktu drive lapisan peta ini.",
-        secRange: "Rentang waktu",
+        secRange: "Jangkauan waktu",
         granularity: "Langkah slider",
         granularityHint: "Seberapa jauh satu lekukan pada slider bergerak ketika widget terbuka.",
         stepSize: "Satuan per taktik",

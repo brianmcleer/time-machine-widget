@@ -200,7 +200,7 @@ System.register([], function (e) {
         storyCopied: "XML copiat. Enganxa- la a l' arranjament de l' estri, importació i exportació.",
         storyCopyFail: "No s' ha pogut copiar. Usa l' XML de baixada.",
         storyDownloaded: "L' XML s' ha descarregat.",
-        storyClear: "Elimina-ho tot",
+        storyClear: "Elimina- ho tot",
         storyClearConfirm: "Elimina- ho tot {n} Els capítols fets aquí? No es pot desfer.",
         storyKeep: "Aquests capítols només viuen en aquest navegador. Copia l' XML al constructor per a mantenir-los a l'app.",
         autoTitle: "Capítols de les dades",

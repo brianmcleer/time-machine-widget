@@ -200,7 +200,7 @@ System.register([], function (e) {
         storyCopied: "XML nokopēts. Ielīmēt to logdaļu uzstādījumos, importēt un eksportēt.",
         storyCopyFail: "Neizdevās kopēt. Izmantot download XML vietā.",
         storyDownloaded: "XML lejupielādēts.",
-        storyClear: "Noņemt visu",
+        storyClear: "Izmest visu",
         storyClearConfirm: "Izmest visu {n} Šeit veidotas nodaļas? To nevar atsaukt.",
         storyKeep: "Šīs nodaļas dzīvo tikai šajā pārlūkprogrammā. Kopēt XML būvētājs, lai saglabātu tos lietotnē.",
         autoTitle: "Datu nodaļas",

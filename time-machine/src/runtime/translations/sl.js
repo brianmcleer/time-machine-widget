@@ -226,7 +226,7 @@ System.register([], function (e) {
         deckFail: "Brskalnik je blokiral prenos.",
         deckNone: "Ni mogoče fotografirati.",
         toWord: "do",
-        video: "Videoposnetek",
+        video: "Video",
         videoHint: "A {s} drugi WebM celotne časovnice: zemljevid na vsakem koraku z datumom in poglavjem na naslovnem traku. Zemljevid deluje, medtem ko snema.",
         videoProgress: "Okvir za snemanje {i} o {n}...",
         videoDone: "Video je pripravljen: {n} okvirji preneseni.",

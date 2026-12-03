@@ -219,7 +219,7 @@ System.register([], function (e) {
         deckIntro: "Üks slaid peatüki kohta (){n}: sellel kuupäeval olev kaart, pealkiri, tekst ja märkused kõlari märkustena ühes failis, mis mängib mis tahes brauseris. Kaart kõnnib läbi iga peatüki, et pilte teha; jätke see üksi, kui see seda teeb.",
         deckHtml: "Veebislaidiseanss",
         deckHtmlHint: "Üks .html-fail, mis mängib igas brauseris: nooled liigutamiseks, S märkmete jaoks, P printimiseks PDF-ile.",
-        deckCancel: "Peata",
+        deckCancel: "Lõpeta",
         deckProgress: "Pildistamine {i} ühest {n}...",
         deckCaption: "{n} omadused {unit}",
         deckDone: "Slaidid valmis: {n} allalaaditud peatükid.",

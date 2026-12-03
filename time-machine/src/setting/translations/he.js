@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "בחר מפה",
         selectMapHint: "מכונת זמן מניעה את השכבות של המפה.",
-        secRange: "טווח זמן",
+        secRange: "טווח הזמן",
         granularity: "צעד שקוף",
         granularityHint: "כמה רחוק אחד על השקופית נע כאשר widget נפתח.",
         stepSize: "יחידות עבור",

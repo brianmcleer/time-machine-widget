@@ -5,7 +5,7 @@ System.register([], function (e) {
       e({
         selectMap: "Sélectionner une carte",
         selectMapHint: "Time Machine conduit les couches de cette carte.",
-        secRange: "Plage temporelle",
+        secRange: "Durée",
         granularity: "Étape slider",
         granularityHint: "Jusqu'où un cran sur le curseur se déplace lorsque le widget s'ouvre.",
         stepSize: "Unités par cran",

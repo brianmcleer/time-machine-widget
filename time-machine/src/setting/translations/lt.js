@@ -185,7 +185,7 @@ System.register([], function (e) {
         brandText: "Teksto spalva",
         brandMuted: "Antrinio teksto spalva",
         brandAccent: "Priimti spalvą",
-        brandTheme: "Apipavidalinimas",
+        brandTheme: "Tema",
         brandHex: "kaip spalvų kodas",
         brandBadColor: "Ne naršyklės spalva žino (naudoti # rrggbb).",
         brandLowContrast: "Tekstas kortelėje skamba: {r} iki 1; 4.5 iki 1 yra kambario grindys.",

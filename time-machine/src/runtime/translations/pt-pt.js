@@ -200,7 +200,7 @@ System.register([], function (e) {
         storyCopied: "XML copiado. Colar nas configurações do widget, importar e exportar.",
         storyCopyFail: "Não foi possível copiar. Usar o XML de Download.",
         storyDownloaded: "XML baixado.",
-        storyClear: "Remover tudo",
+        storyClear: "Remover todos",
         storyClearConfirm: "Remover todos {n} Capítulos feitos aqui? Isto não pode ser desfeito.",
         storyKeep: "Estes capítulos vivem apenas neste navegador. Copie o XML para o construtor para mantê-los no aplicativo.",
         autoTitle: "Capítulos dos dados",
