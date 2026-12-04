@@ -107,6 +107,16 @@ export async function readServiceFields (owner: any, fetchJson?: (url: string) =
   return out
 }
 
+/** True for the error a cancelled request rejects with. */
+export function isAbort (e: any): boolean {
+  return !!e && (e.name === 'AbortError' || e.message === 'AbortError')
+}
+
+/** Query options carrying the abort signal, or undefined when there is none. */
+function sig (signal?: AbortSignal): { signal: AbortSignal } | undefined {
+  return signal ? { signal } : undefined
+}
+
 export function withTimeout<T> (p: Promise<T>, ms: number): Promise<T> {
   return new Promise<T>((resolve, reject) => {
     const t = setTimeout(() => { reject(new Error('timeout')) }, ms)
@@ -367,26 +377,26 @@ export async function dataRange (targets: TimeTarget[], queryStats: (target: Tim
 }
 
 /** Runs min/max statistics through the SDK query API on a layer or sublayer. */
-export async function sdkStats (target: TimeTarget, field: string, widgetId: string, window?: YearWindow): Promise<Stat> {
+export async function sdkStats (target: TimeTarget, field: string, widgetId: string, window?: YearWindow, signal?: AbortSignal): Promise<Stat> {
   const f = safeField(field)
   if (!f) return { min: null, max: null }
   const base = originalWhere(target.target, widgetId) || '1=1'
-  const first = await statsWhere(target, f, base)
+  const first = await statsWhere(target, f, base, signal)
   const { min, max } = yearWindow(window)
   // a placeholder max (2999, 9999) or min (1899) hides the real edge: ask once more inside the window
   let out = first
   if (typeof first.max === 'number' && !isRealisticDate(first.max, window)) {
-    const again = await statsWhere(target, field, `(${base}) AND ${f} < TIMESTAMP '${max + 1}-01-01 00:00:00'`).catch(() => first)
+    const again = await statsWhere(target, field, `(${base}) AND ${f} < TIMESTAMP '${max + 1}-01-01 00:00:00'`, signal).catch((e) => { if (isAbort(e)) throw e; return first })
     out = { ...out, max: again.max }
   }
   if (typeof first.min === 'number' && !isRealisticDate(first.min, window)) {
-    const again = await statsWhere(target, field, `(${base}) AND ${f} >= TIMESTAMP '${min}-01-01 00:00:00'`).catch(() => first)
+    const again = await statsWhere(target, field, `(${base}) AND ${f} >= TIMESTAMP '${min}-01-01 00:00:00'`, signal).catch((e) => { if (isAbort(e)) throw e; return first })
     out = { ...out, min: again.min }
   }
   return out
 }
 
-async function statsWhere (target: TimeTarget, field: string, where: string): Promise<Stat> {
+async function statsWhere (target: TimeTarget, field: string, where: string, signal?: AbortSignal): Promise<Stat> {
   const obj = target.target
   if (!obj || typeof obj.queryFeatures !== 'function' || typeof obj.createQuery !== 'function') return { min: null, max: null }
   const q = obj.createQuery()
@@ -399,7 +409,7 @@ async function statsWhere (target: TimeTarget, field: string, where: string): Pr
   // epoch ms can be negative: 1880 annexations are before 1970
   const num = (v: any): number | null => { if (v == null || v === '') return null; const n = typeof v === 'string' ? Date.parse(v) : Number(v); return isFinite(n) ? n : null }
   try {
-    const r = await obj.queryFeatures(q)
+    const r = await obj.queryFeatures(q, sig(signal))
     const a = r && r.features && r.features[0] && r.features[0].attributes
     if (a) {
       // servers differ in the case of the statistic name (TM_MIN on some databases)
@@ -409,19 +419,19 @@ async function statsWhere (target: TimeTarget, field: string, where: string): Pr
       if (out.min !== null || out.max !== null) return out
       statsNote(target, field, 'statistics answered without a usable min or max: ' + JSON.stringify(a).slice(0, 200))
     } else statsNote(target, field, 'statistics answered with no record')
-  } catch (e) { statsNote(target, field, 'statistics failed: ' + String((e && (e as any).message) || e)) }
+  } catch (e) { if (isAbort(e)) throw e; statsNote(target, field, 'statistics failed: ' + String((e && (e as any).message) || e)) }
   const edge = async (desc: boolean): Promise<number | null> => {
     const q2 = obj.createQuery()
     q2.where = `(${where}) AND ${field} IS NOT NULL`
     q2.outFields = [field]; q2.returnGeometry = false; q2.num = 1
     q2.orderByFields = [`${field} ${desc ? 'DESC' : 'ASC'}`]
-    const r2 = await obj.queryFeatures(q2)
+    const r2 = await obj.queryFeatures(q2, sig(signal))
     const a2 = r2 && r2.features && r2.features[0] && r2.features[0].attributes
     if (!a2) return null
     for (const k of Object.keys(a2)) if (k.toLowerCase() === field.toLowerCase()) return num(a2[k])
     return null
   }
-  try { const [mn, mx] = await Promise.all([edge(false), edge(true)]); if (mn === null && mx === null) statsNote(target, field, 'ordered reads answered without a date'); return { min: mn, max: mx } } catch (e) { statsNote(target, field, 'ordered reads failed: ' + String((e && (e as any).message) || e)); return { min: null, max: null } }
+  try { const [mn, mx] = await Promise.all([edge(false), edge(true)]); if (mn === null && mx === null) statsNote(target, field, 'ordered reads answered without a date'); return { min: mn, max: mx } } catch (e) { if (isAbort(e)) throw e; statsNote(target, field, 'ordered reads failed: ' + String((e && (e as any).message) || e)); return { min: null, max: null } }
 }
 
 /** The last reason a range read came up empty, per layer, for the panel and the console. */
@@ -438,7 +448,7 @@ function statsNote (target: TimeTarget, field: string, why: string): void {
  * layer's own filter, for a brief highlight. Empty when the layer cannot answer or the
  * change is too big to be useful (more than `cap` features).
  */
-export async function newSince (target: TimeTarget, widgetId: string, from: number, to: number, g: Granularity, cap: number = 2500, timeoutMs: number = 4000): Promise<number[]> {
+export async function newSince (target: TimeTarget, widgetId: string, from: number, to: number, g: Granularity, cap: number = 2500, timeoutMs: number = 4000, signal?: AbortSignal): Promise<number[]> {
   const obj = target.target
   if (!obj || target.kind !== 'layer' || typeof obj.queryObjectIds !== 'function' || typeof obj.createQuery !== 'function') return []
   // the unit after the previous position up to the new one
@@ -448,10 +458,10 @@ export async function newSince (target: TimeTarget, widgetId: string, from: numb
     const q = obj.createQuery()
     q.where = combineWhere(originalWhere(obj, widgetId), ours) || ours
     q.returnGeometry = false
-    const ids: any = await withTimeout(obj.queryObjectIds(q), timeoutMs)
+    const ids: any = await withTimeout(obj.queryObjectIds(q, sig(signal)), timeoutMs)
     if (!Array.isArray(ids) || ids.length > cap) return []
     return ids
-  } catch (e) { return [] }
+  } catch (e) { if (isAbort(e)) throw e; return [] }
 }
 
 /* ------------------------------------------------------------------ activity counts */
@@ -462,7 +472,7 @@ export async function newSince (target: TimeTarget, widgetId: string, from: numb
  * expression the bars fall back to a small number of count requests, one per bucket.
  * Never throws; an empty map means "nothing known".
  */
-export async function activityCounts (target: TimeTarget, unit: ActivityUnit, widgetId: string, bars: ActivityBar[], domainStart: number, g: Granularity, timeoutMs: number = 8000): Promise<Map<string, number>> {
+export async function activityCounts (target: TimeTarget, unit: ActivityUnit, widgetId: string, bars: ActivityBar[], domainStart: number, g: Granularity, timeoutMs: number = 8000, signal?: AbortSignal): Promise<Map<string, number>> {
   const out = new Map<string, number>()
   const obj = target.target
   const field = safeField(target.pick.start)
@@ -475,7 +485,7 @@ export async function activityCounts (target: TimeTarget, unit: ActivityUnit, wi
       q.returnGeometry = false
       q.outStatistics = [{ statisticType: 'count', onStatisticField: field, outStatisticFieldName: 'tm_n' }]
       q.groupByFieldsForStatistics = unit === 'year' ? [`EXTRACT(YEAR FROM ${field})`] : [`EXTRACT(YEAR FROM ${field})`, `EXTRACT(MONTH FROM ${field})`]
-      const r: any = await withTimeout(obj.queryFeatures(q), timeoutMs)
+      const r: any = await withTimeout(obj.queryFeatures(q, sig(signal)), timeoutMs)
       const feats: any[] = r && Array.isArray(r.features) ? r.features : []
       for (const f of feats) {
         const at = f && f.attributes ? f.attributes : {}
@@ -492,14 +502,14 @@ export async function activityCounts (target: TimeTarget, unit: ActivityUnit, wi
         out.set(key, (out.get(key) || 0) + n)
       }
       if (feats.length) return out
-    } catch (e) { /* fall through to the bucket counts */ }
+    } catch (e) { if (isAbort(e)) throw e /* else fall through to the bucket counts */ }
   }
   if (typeof obj.queryFeatureCount !== 'function' || bars.length > 40) return out
   const jobs = bars.map(async b => {
     const from = indexToDate(domainStart, b.from, g); const to = indexToDate(domainStart, b.to, g)
     const q = obj.createQuery()
     q.where = `(${base}) AND ${field} >= ${sqlTimestamp(from)} AND ${field} < ${sqlTimestamp(to)}`
-    try { const n = await withTimeout(obj.queryFeatureCount(q), timeoutMs); if (typeof n === 'number') out.set(b.key, n) } catch (e) { /* skip */ }
+    try { const n = await withTimeout(obj.queryFeatureCount(q, sig(signal)), timeoutMs); if (typeof n === 'number') out.set(b.key, n) } catch (e) { if (isAbort(e)) throw e /* else skip */ }
   })
   await Promise.all(jobs)
   return out

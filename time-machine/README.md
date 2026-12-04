@@ -39,7 +39,7 @@ Built and maintained by the GIS Division, City of Grand Junction, Colorado.
 
 ## Requirements
 
-- ArcGIS Experience Builder Developer Edition 1.19 or later (tested on 1.21). EB 1.18 and earlier run React 18 and are not supported.
+- ArcGIS Experience Builder Developer Edition 1.19 or later (tested on 1.22). EB 1.18 and earlier run React 18 and are not supported.
 - The widget declares no third-party dependencies. `arcgis-map-components` (for the Compare divider), `calcite-components`, `jimu-*` and `esri/*` are supplied by Experience Builder.
 
 ## Install
@@ -95,7 +95,7 @@ Add the **Set the Time Machine date** action to a List, Table, Feature Info or B
 
 ## Known limits
 
-- Tested on Experience Builder 1.21 with Maps SDK 5.x, in Chrome and Edge, against hosted feature layers, feature layers from map services and map image layers with dated sublayers. Tile layers and imagery are driven only through year sets (group layers whose children are named by year).
+- Tested on Experience Builder 1.22 with Maps SDK 5.2, in Chrome and Edge, against hosted feature layers, feature layers from map services and map image layers with dated sublayers. Tile layers and imagery are driven only through year sets (group layers whose children are named by year).
 - A map service draws one picture per change, so on a slow service Play shows fewer pictures than steps; the date keeps its pace and the map shows the newest date it can.
 - Client side mode reads up to the builder's cap of features per layer (50,000 by default); larger layers fall back to server statistics for the range.
 - Read aloud uses the browser's own voices and needs one click on the page first. Video export produces WebM (no MP4). The presenter window needs pop ups allowed for the app's site.
@@ -108,7 +108,7 @@ From the widget folder, with the client's TypeScript on the path (it is, once `p
 ```
 npx tsc -p .                     # editor type check, must print nothing
 node tests/transpile.js          # syntax and emit of every source file
-node --test tests/*.test.js      # 80 tests over the date logic, the layer engine, compare, presentation, the help guide and the XML codec
+node --test tests/*.test.js      # 90 tests over the date logic, the layer engine, compare, presentation, the help guide, the XML codec and the Esri check
 ```
 
 ## Usage telemetry

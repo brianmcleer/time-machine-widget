@@ -51,7 +51,8 @@ test('applyChapterBasemap: well known id straight on the map, portal item throug
 test('showChapterFeature queries one feature and opens the popup', async () => {
   let opened = null; let where = null
   const layer = { id: 'permits', createQuery: () => ({}), queryFeatures: async (q) => { where = q.where; return { features: [{ attributes: { id: 1 }, geometry: { type: 'point' } }] } } }
-  const view = { openPopup: async (o) => { opened = o } }
+  // a JimuMapView without a map component: the view's popup is the fallback
+  const view = { view: { openPopup: async (o) => { opened = o } } }
   const map = { allLayers: coll([layer]) }
   assert.equal(await st.showChapterFeature(view, map, { date: 'x', featureLayerId: 'permits', featureWhere: 'PERMIT = 7' }), true)
   assert.equal(where, 'PERMIT = 7'); assert.equal(opened.features.length, 1)

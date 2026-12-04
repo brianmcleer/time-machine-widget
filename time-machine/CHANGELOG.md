@@ -2,6 +2,22 @@
 
 All notable changes to the Time Machine widget. Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 1.0.2 (2026-12-04)
+
+Esri check for Experience Builder 1.22 (Maps SDK for JavaScript 5.2.0, `@arcgis/core` 5.2.0). See `docs/esri-guidance.md`.
+
+Changed
+- The date stamp, the presentation banner and the Compare divider go into the map component (`jimuMapView.mapComponent`): the stamp in a corner slot, the banner and divider in the default slot with the divider's `referenceElement` set to the map. `view.ui` is used only when there is no map component.
+- Clean stage while presenting hides the map component's corner tools and puts them back on exit (`view.ui.components` only without a map component).
+- Chapter popups open and close through the map component's `openPopup` and `closePopup`; the view's methods are the fallback.
+- The what changed glow uses its own named entry in `view.highlights` (theme primary color) instead of the map's default highlight. Widgets sharing the entry are counted, so the last one to close removes it, and an entry someone else added is never removed.
+
+Fixed
+- A chapter's feature query now keeps the layer's own filter and ANDs the chapter clause on, instead of replacing it.
+- Feature counts, activity bars, the what changed ids and the client side date read pass an `AbortSignal`: a newer slider move, a layer change or closing the widget cancels the requests still on their way. A cancelled date read is not stored as a failed layer and is read again on the next run.
+- Chapter flights and the slow zoom pass an `AbortSignal` and stop when the show ends.
+- The range read from the data (statistics and ordered reads) passes an `AbortSignal`: a newer read or closing the widget cancels it, and a cancelled read is never reported as a failed range.
+
 ## 1.0.1 (2026-09-25)
 
 Fixed

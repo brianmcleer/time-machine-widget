@@ -10,7 +10,7 @@
  * Pure functions over plain arrays; the loader is duck-typed against the SDK query API.
  */
 import type { TimeTarget } from './layerEngine'
-import { originalWhere, withTimeout } from './layerEngine'
+import { originalWhere, withTimeout, isAbort } from './layerEngine'
 import { activityKey, coerceDate, endOfUnit, startOfUnit, isRealisticDate, type ActivityUnit, type YearWindow } from './timeMath'
 import type { Granularity } from '../../config'
 
@@ -32,9 +32,12 @@ export interface LoadOptions {
   max: number
   pageSize?: number
   timeoutMs?: number
+  /** Cancels the read; the promise then rejects with an AbortError instead of resolving null. */
+  signal?: AbortSignal
 }
 
-/** Reads the date values of a layer. Resolves null when the layer cannot be read or is over the cap. */
+/** Reads the date values of a layer. Resolves null when the layer cannot be read or is over the cap.
+ *  A cancelled read rejects with an AbortError, so it is never mistaken for a layer that failed. */
 export async function loadDateCache (t: TimeTarget, o: LoadOptions): Promise<DateCache | null> {
   const obj = t.target
   if (!obj || t.kind !== 'layer' || typeof obj.queryFeatures !== 'function' || typeof obj.createQuery !== 'function') return null
@@ -56,7 +59,8 @@ export async function loadDateCache (t: TimeTarget, o: LoadOptions): Promise<Dat
     q.num = page
     q.orderByFields = [oidField]
     let r: any
-    try { r = await withTimeout(obj.queryFeatures(q), timeout) } catch (e) { return null }
+    if (o.signal && o.signal.aborted) throw abortError()
+    try { r = await withTimeout(obj.queryFeatures(q, o.signal ? { signal: o.signal } : undefined), timeout) } catch (e) { if (isAbort(e) || (o.signal && o.signal.aborted)) throw abortError(); return null }
     const feats: any[] = r && Array.isArray(r.features) ? r.features : []
     // a service that ignores the offset hands the same page back: give up rather than loop
     const firstId = feats.length ? Number(feats[0].attributes && feats[0].attributes[oidField]) : NaN
@@ -75,6 +79,8 @@ export async function loadDateCache (t: TimeTarget, o: LoadOptions): Promise<Dat
   }
   return { ids, starts, ends, complete: true, total: ids.length }
 }
+
+function abortError (): Error { const e = new Error('AbortError'); e.name = 'AbortError'; return e }
 
 /** Oldest and newest start (and end) dates, NaN when none. */
 export function cacheRange (c: DateCache, w?: YearWindow): { start: number, end: number } {

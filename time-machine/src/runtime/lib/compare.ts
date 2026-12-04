@@ -13,6 +13,7 @@
 import type { TimeTarget, YearSetTarget } from './layerEngine'
 import { buildWhere, combineWhere, pickYearChild } from './timeMath'
 import { originalWhere } from './layerEngine'
+import { addToMapManual } from './mapComponent'
 import type { Granularity } from '../../config'
 
 const SWIPE_POINTER_CSS = ':host{pointer-events:none!important}' +
@@ -52,10 +53,14 @@ export interface CompareSession {
   yearSets: YearSetTarget[]
   Collection: any
   onInput: () => void
+  /** Takes the divider off the map (map component child, or view.ui on releases without one). */
+  off?: () => void
 }
 
 export interface CompareDeps {
   view: any
+  /** The JimuMapView: the divider goes in its map component when there is one. */
+  jimuMapView?: any
   Collection: any
   /** Builds a MapImageLayer for the right side of a map service. Absent: sublayers follow date A on both sides. */
   MapImageLayer?: any
@@ -184,9 +189,9 @@ export async function startCompare (d: CompareDeps): Promise<CompareSession> {
   swipe.addEventListener('arcgisSwipeChange', onInput)
   letMapEventsThroughSwipe(swipe)
   swipe.addEventListener('arcgisReady', () => { letMapEventsThroughSwipe(swipe) }, { once: true })
-  view.ui.add(swipe, 'manual')
+  const off = addToMapManual(d.jimuMapView || { view }, swipe)
   letMapEventsThroughSwipe(swipe)
-  return { swipe, clones, originals, touched, yearSets, Collection, onInput }
+  return { swipe, clones, originals, touched, yearSets, Collection, onInput, off }
 }
 
 /** Which year-set children go on which side, switching their visibility as it goes. */
@@ -244,7 +249,7 @@ export function updateCompareDates (s: CompareSession, d: Pick<CompareDeps, 'wid
 export function stopCompare (view: any, s: CompareSession | null): void {
   if (!s) return
   try { s.swipe.removeEventListener('arcgisSwipeInput', s.onInput); s.swipe.removeEventListener('arcgisSwipeChange', s.onInput) } catch (e) { /* ignore */ }
-  try { view && view.ui && view.ui.remove(s.swipe) } catch (e) { /* ignore */ }
+  if (s.off) { try { s.off() } catch (e) { /* ignore */ } } else { try { view && view.ui && view.ui.remove(s.swipe) } catch (e) { /* ignore */ } }
   try { s.swipe.remove && s.swipe.remove() } catch (e) { /* ignore */ }
   const map = view && view.map
   for (const c of s.clones) { try { map && map.remove(c) } catch (e) { /* ignore */ } try { c.destroy && c.destroy() } catch (e) { /* ignore */ } }

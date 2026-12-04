@@ -1,8 +1,8 @@
 /**
  * Time Machine - the presentation banner on the map.
  *
- * A plain DOM card added through view.ui so it sits over the map and survives the
- * widget panel being collapsed. Built without React on purpose: view.ui takes a DOM
+ * A plain DOM card added to the map component (view.ui only without one) so it sits over the map and survives the
+ * widget panel being collapsed. Built without React on purpose: the map takes a DOM
  * node, and a portal into a node the SDK owns is fragile across re-renders.
  *
  * Colors come from the theme tokens the widget passes in (handoff 11.2). The wrapper

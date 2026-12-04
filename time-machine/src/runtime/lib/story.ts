@@ -7,7 +7,8 @@
  */
 import type { Chapter, Config } from '../../config'
 import { configToXml } from '../../configXml'
-import { toIsoDate } from './timeMath'
+import { toIsoDate, combineWhere } from './timeMath'
+import { openMapPopup } from './mapComponent'
 
 export interface LayerUndo { layer: any, visible: boolean }
 
@@ -93,19 +94,24 @@ export function applyChapterBasemap (map: any, id: string | undefined, Basemap: 
   return prev
 }
 
-/** Find the chapter's feature and open the popup on it. Resolves false when nothing matched. */
-export async function showChapterFeature (view: any, map: any, chapter: Chapter | null | undefined): Promise<boolean> {
-  if (!view || !chapter || !chapter.featureLayerId) return false
+/**
+ * Find the chapter's feature and open the popup on it. Resolves false when nothing matched.
+ * The query starts from layer.createQuery(), so the layer's own filter stays in force and
+ * the chapter's clause is ANDed on. The popup opens through the map component when there is one.
+ */
+export async function showChapterFeature (jimuMapView: any, map: any, chapter: Chapter | null | undefined): Promise<boolean> {
+  if (!jimuMapView || !chapter || !chapter.featureLayerId) return false
   const layer = allLayers(map).find(l => l && String(l.id) === String(chapter.featureLayerId))
   if (!layer || typeof layer.queryFeatures !== 'function') return false
   try {
     const q = typeof layer.createQuery === 'function' ? layer.createQuery() : {}
-    q.where = chapter.featureWhere && chapter.featureWhere.trim() ? chapter.featureWhere : '1=1'
+    const own = chapter.featureWhere && chapter.featureWhere.trim() ? chapter.featureWhere.trim() : null
+    q.where = combineWhere(q.where, own) || '1=1'
     q.outFields = ['*']; q.returnGeometry = true; q.num = 1
     const r = await layer.queryFeatures(q)
     const f = r && r.features && r.features[0]
     if (!f) return false
-    if (typeof view.openPopup === 'function') await view.openPopup({ features: [f], location: f.geometry && f.geometry.type === 'point' ? f.geometry : undefined })
+    await openMapPopup(jimuMapView, { features: [f], location: f.geometry && f.geometry.type === 'point' ? f.geometry : undefined })
     return true
   } catch (e) { return false }
 }

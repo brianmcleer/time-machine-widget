@@ -36,6 +36,7 @@ import {
   isTargetOn, visibilitySignature, activityCounts, newSince, statsNotes, originalWhere, type TimeTarget, type YearSetTarget, type SkipReason
 } from './lib/layerEngine'
 import { startCompare, stopCompare, updateCompareDates, type CompareSession } from './lib/compare'
+import { addToMapCorner, addToMapManual, closeMapPopup, cleanStage, ensureHighlight, isAbortError, type Corner } from './lib/mapComponent'
 import { sortedChapters, chapterStartingAt, chapterInEffect, nextChapter, prevChapter, bannerModel, chapterTarget, chapterGoToOptions, chapterHold as holdFor, presentKey, type ChapterAt } from './lib/presentation'
 import { captureView, applyChapterLayers, restoreLayers, mergeUndo, applyChapterBasemap, showChapterFeature, readDraft, writeDraft, mergeChapters, storyXml, moveChapter, type LayerUndo, type PresenterState, type PresenterCommand } from './lib/story'
 import { openPresenter, type PresenterHandle } from './lib/presenterWindow'
@@ -161,13 +162,19 @@ const Widget: React.FC<Props> = (props) => {
   const voiceRef = useRef(voiceOn); voiceRef.current = voiceOn
   const dwellRef = useRef<Record<number, number>>({})
   const dwellSince = useRef<{ index: number, at: number } | null>(null)
-  const uiComponentsRef = useRef<any>(null)
+  // undo for the clean stage, and the remover for the banner (map component slot or view.ui)
+  const stageUndoRef = useRef<(() => void) | null>(null)
+  const bannerOffRef = useRef<(() => void) | null>(null)
+  // cancels chapter flights when the show ends
+  const flyAbortRef = useRef<AbortController | null>(null)
   const [countdown, setCountdown] = useState<number | null>(null)
   const stampRef = useRef<HTMLDivElement | null>(null)
   const presentBtnRef = useRef<HTMLButtonElement | null>(null)
   const prevAppliedRef = useRef<number | null>(null)
   const highlightsRef = useRef<Array<{ remove: () => void }>>([])
   const highlightSeq = useRef(0)
+  // named entry in view.highlights for the change glow (Maps SDK 5.x), set up per map view
+  const hlName = useRef<string | null>(null)
   const thumbsRef = useRef<Map<number, string>>(new Map())
   const kioskApplied = useRef(false)
 
@@ -463,18 +470,21 @@ const Widget: React.FC<Props> = (props) => {
   useEffect(() => {
     if (!jmv || cfg.clientSide === false) return
     let live = true
+    const ac = typeof AbortController === 'function' ? new AbortController() : null
     const jobs = targets.filter(x => x.kind === 'layer' && !cacheRef.current.has(cacheKeyOf(x)))
       .sort((x, y) => Number(y.on) - Number(x.on))
     if (!jobs.length) return
     void Promise.all(jobs.map(async x => {
       const k = cacheKeyOf(x)
-      const c = await loadDateCache(x, { widgetId: props.id, max: Math.max(1000, Number(cfg.clientMaxFeatures) || 50000) })
+      let c: DateCache | null
+      // a cancelled read is not a failed layer: nothing is stored and the next run reads it again
+      try { c = await loadDateCache(x, { widgetId: props.id, max: Math.max(1000, Number(cfg.clientMaxFeatures) || 50000), signal: ac ? ac.signal : undefined }) } catch (e) { return }
       if (!live) return
       cacheRef.current.set(k, c)
       if (c) try { console.info('[time-machine] dates cached', x.title, c.total) } catch (e) { /* ignore */ }
       setCacheTick(t => t + 1)
     }))
-    return () => { live = false }
+    return () => { live = false; if (ac) ac.abort() }
   }, [jmv, cacheKeys, cfg.clientSide, cfg.clientMaxFeatures]) // eslint-disable-line react-hooks/exhaustive-deps
   const cacheOf = (x: TimeTarget): DateCache | null => (cfg.clientSide === false ? null : cacheRef.current.get(cacheKeyOf(x)) || null)
   /** True while the layer's dates are still on their way: no point asking the server meanwhile. */
@@ -511,9 +521,10 @@ const Widget: React.FC<Props> = (props) => {
     // the attribution strip runs along the bottom edge: sit above it
     const lift = corner.indexOf('bottom') === 0 ? 'margin-bottom:22px;' : ''
     el.style.cssText = `${lift}pointer-events:none;font:600 13px/1.2 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:5px 9px;border-radius:${tokens.radius};background:${tokens.surface};color:${tokens.text};box-shadow:${tokens.shadow};border-left:4px solid ${tokens.primary};white-space:nowrap;`
-    try { jmv.view.ui.add(el, corner) } catch (e) { return }
+    let off: () => void
+    try { off = addToMapCorner(jmv, el, corner as Corner) } catch (e) { return }
     stampRef.current = el
-    return () => { try { jmv.view.ui.remove(el) } catch (e) { /* ignore */ } el.remove(); stampRef.current = null }
+    return () => { off(); stampRef.current = null }
   }, [jmv, cfg.showMapStamp, cfg.stampPosition]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     const el = stampRef.current; if (!el || !domain) return
@@ -521,6 +532,18 @@ const Widget: React.FC<Props> = (props) => {
     el.style.background = tokens.surface; el.style.color = tokens.text; el.style.borderLeftColor = tokens.primary
     el.textContent = mode === 'single' ? `${t('asOf')} ${formatDate(dateA, g)}` : mode === 'range' ? `${formatDate(Math.min(dateA, dateB), g)} ${t('toWord')} ${formatDate(Math.max(dateA, dateB), g)}` : `${formatDate(dateA, g)} | ${formatDate(dateB, g)}`
   }, [dateA, dateB, mode, presenting, props.state, tokens, domain, g, t])
+
+  /* the glow uses its own named highlight in the theme's primary color, not the map's default */
+  useEffect(() => {
+    if (!jmv || cfg.highlightNew === false) { hlName.current = null; return }
+    const h = ensureHighlight(jmv.view, `time-machine-${props.id}-new`, tokens.primary)
+    hlName.current = h.name
+    return () => {
+      for (const x of highlightsRef.current) { try { x.remove() } catch (e) { /* ignore */ } }
+      highlightsRef.current = []
+      h.remove(); hlName.current = null
+    }
+  }, [jmv, cfg.highlightNew, tokens.primary, props.id])
 
   /* what changed: features that appeared since the previous position glow for a moment */
   useEffect(() => {
@@ -530,24 +553,27 @@ const Widget: React.FC<Props> = (props) => {
     // while playing fast there is no time to see a glow, and the queries would pile up
     if (prev === null || dateA <= prev || dateA - prev > 366 * 86400000 * 12 || (playing && (cfg.playIntervalMs || 1000) * speed < 800)) return
     const seq = ++highlightSeq.current
+    // the next slider move or unmount cancels the id reads still on their way
+    const ac = typeof AbortController === 'function' ? new AbortController() : null
     const timer = setTimeout(async () => {
       for (const h of highlightsRef.current) { try { h.remove() } catch (e) { /* ignore */ } }
       highlightsRef.current = []
       const live = targets.filter(x => x.enabled && x.on && x.kind === 'layer')
       await Promise.all(live.map(async x => {
         const c = cacheOf(x)
-        const ids = c ? cacheIdsBetween(c, indexToDate(startOfUnit(prev, g), 1, g), endOfUnit(dateA, g)) : await newSince(x, props.id, prev, dateA, g)
+        let ids: number[]
+        try { ids = c ? cacheIdsBetween(c, indexToDate(startOfUnit(prev, g), 1, g), endOfUnit(dateA, g)) : await newSince(x, props.id, prev, dateA, g, undefined, undefined, ac ? ac.signal : undefined) } catch (e) { return }
         if (!ids.length || seq !== highlightSeq.current) return
         try {
           const lv = await jmv.view.whenLayerView(x.target)
           if (seq !== highlightSeq.current || !lv || typeof lv.highlight !== 'function') return
-          const h = lv.highlight(ids)
+          const h = hlName.current ? lv.highlight(ids, { name: hlName.current }) : lv.highlight(ids)
           highlightsRef.current.push(h)
           setTimeout(() => { try { h.remove() } catch (e) { /* ignore */ } highlightsRef.current = highlightsRef.current.filter(x => x !== h) }, 1800)
         } catch (e) { /* no layer view */ }
       }))
     }, 220)
-    return () => clearTimeout(timer)
+    return () => { clearTimeout(timer); if (ac) ac.abort() }
   }, [dateA, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
   /* remember the date for next time */
@@ -560,6 +586,7 @@ const Widget: React.FC<Props> = (props) => {
   useEffect(() => {
     if (!domain || cfg.showCounts === false || cfg.showLayerList === false || playing) return
     const seq = ++countSeq.current
+    const ac = typeof AbortController === 'function' ? new AbortController() : null
     const timer = setTimeout(async () => {
       const next: Record<string, number | null> = {}
       for (const x of targets) {
@@ -574,15 +601,15 @@ const Widget: React.FC<Props> = (props) => {
         try {
           const q = typeof x.target.createQuery === 'function' ? x.target.createQuery() : {}
           q.where = (whereRef.current.has(x.key) ? whereRef.current.get(x.key) : x.target.definitionExpression) || '1=1'
-          const n = await x.target.queryFeatureCount(q)
+          const n = await x.target.queryFeatureCount(q, ac ? { signal: ac.signal } : undefined)
           if (seq !== countSeq.current) return
           next[x.key] = typeof n === 'number' ? n : null
           setCounts(c => ({ ...c, ...next }))
-        } catch (e) { next[x.key] = null }
+        } catch (e) { if (isAbortError(e)) return; next[x.key] = null }
       }
       if (seq === countSeq.current) setCounts(c => ({ ...c, ...next }))
     }, cfg.clientSide === false ? 500 : 150)
-    return () => clearTimeout(timer)
+    return () => { clearTimeout(timer); if (ac) ac.abort() }
   }, [a, b, mode, targets, domain, playing, cfg.showCounts, cfg.showLayerList, cacheTick])
 
   /* activity bars: one grouped count per layer, in the background, when the layer set or range changes */
@@ -593,12 +620,16 @@ const Widget: React.FC<Props> = (props) => {
     const unit = activityUnit(domain.start, domain.end, g)
     const live = targets.filter(x => x.enabled && x.on)
     const empty = activityBars(domain.start, domain.end, g, unit, [])
+    const ac = typeof AbortController === 'function' ? new AbortController() : null
     const timer = setTimeout(async () => {
-      const per = await Promise.all(live.map(async x => { const c = cacheOf(x); return { key: x.key, title: x.title, counts: c ? cacheActivity(c, unit) : cachePending(x) ? new Map<string, number>() : await activityCounts(x, unit, props.id, empty, domain.start, g) } }))
+      let per: Array<{ key: string, title: string, counts: Map<string, number> }>
+      try {
+        per = await Promise.all(live.map(async x => { const c = cacheOf(x); return { key: x.key, title: x.title, counts: c ? cacheActivity(c, unit) : cachePending(x) ? new Map<string, number>() : await activityCounts(x, unit, props.id, empty, domain.start, g, undefined, ac ? ac.signal : undefined) } }))
+      } catch (e) { return } // cancelled: a newer read is on its way
       if (seq !== activitySeq.current) return
       setActivity({ unit, bars: activityBars(domain.start, domain.end, g, unit, per.map(p => p.counts)), perLayer: per })
     }, 300)
-    return () => clearTimeout(timer)
+    return () => { clearTimeout(timer); if (ac) ac.abort() }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [domain, g, activityKeys, cfg.showActivity, props.id, cacheTick])
 
@@ -682,7 +713,7 @@ const Widget: React.FC<Props> = (props) => {
     if (inkRef.current) inkRef.current.clear() // ink belongs to the chapter it was drawn on
     if (jmv) {
       // map state the chapter asks for: layers, basemap, then the flight, then the feature popup and a thumbnail
-      if (!ch.featureLayerId) { try { jmv.view.closePopup() } catch (e) { /* ignore */ } }
+      if (!ch.featureLayerId) closeMapPopup(jmv)
       layerUndoRef.current = mergeUndo(layerUndoRef.current, applyChapterLayers(jmv.view.map, ch))
       if (ch.basemap) {
         void (async () => {
@@ -695,7 +726,7 @@ const Widget: React.FC<Props> = (props) => {
       }
       const after = (): void => {
         if (!bannerRef.current || landSeq.current !== my) return
-        void showChapterFeature(jmv.view, jmv.view.map, ch)
+        void showChapterFeature(jmv, jmv.view.map, ch)
         // the hold and the slow zoom start once the map has arrived, so a flight never eats the hold
         const hold = holdFor(ch, holdDefault())
         if (playingRef.current && cfg.presentStep !== 'chapters') {
@@ -707,7 +738,7 @@ const Widget: React.FC<Props> = (props) => {
         const drift = target && !reduceMotion() ? driftTarget(target.scale || jmv.view.scale, motion) : null
         if (drift) {
           const ms = playingRef.current ? Math.max(1000, hold) : 6000
-          timers.push(setTimeout(() => { if (bannerRef.current && landSeq.current === my) { try { void jmv.view.goTo({ scale: drift.scale }, { duration: ms, easing: 'linear' }) } catch (e) { /* ignore */ } } }, 100))
+          timers.push(setTimeout(() => { if (bannerRef.current && landSeq.current === my) { try { void jmv.view.goTo({ scale: drift.scale }, { duration: ms, easing: 'linear', signal: flyAbortRef.current ? flyAbortRef.current.signal : undefined }).catch(() => { /* interrupted */ }) } catch (e) { /* ignore */ } } }, 100))
         }
         if (cfg.chapterGrid !== false && !thumbsRef.current.has(c.index) && typeof jmv.view.takeScreenshot === 'function') {
           try {
@@ -718,7 +749,7 @@ const Widget: React.FC<Props> = (props) => {
         }
       }
       if (target) {
-        try { void jmv.view.goTo({ center: target.center, scale: target.scale, rotation: target.rotation }, opts).then(after, () => { /* interrupted by the next chapter */ }) } catch (e) { after() }
+        try { void jmv.view.goTo({ center: target.center, scale: target.scale, rotation: target.rotation }, { ...opts, signal: flyAbortRef.current ? flyAbortRef.current.signal : undefined }).then(after, () => { /* interrupted by the next chapter or the end of the show */ }) } catch (e) { after() }
       } else timers.push(setTimeout(after, 300))
     }
     if (voiceRef.current) {
@@ -777,7 +808,7 @@ const Widget: React.FC<Props> = (props) => {
         try { [MapImageLayer] = await loadArcGISJSAPIModules(['esri/layers/MapImageLayer']) } catch (e) { MapImageLayer = null }
       }
       const session = await startCompare({
-        view: jmv.view, Collection, MapImageLayer, widgetId: props.id, g, targets, yearSets,
+        view: jmv.view, jimuMapView: jmv, Collection, MapImageLayer, widgetId: props.id, g, targets, yearSets,
         dateA: indexToDate(domain.start, a, g), dateB: indexToDate(domain.start, bIndex, g),
         position, onPosition: setPosition
       })
@@ -850,6 +881,9 @@ const Widget: React.FC<Props> = (props) => {
    * whenever the set of layers following the slider changes. The user's date is kept.
    */
   const rangeSourceRef = useRef<'settings' | 'provisional' | 'data' | 'failed'>('provisional')
+  // the range read in flight: a newer read or unmount cancels it
+  const rangeAbortRef = useRef<AbortController | null>(null)
+  useEffect(() => () => { if (rangeAbortRef.current) { try { rangeAbortRef.current.abort() } catch (e) { /* ignore */ } } }, [])
   const refitRange = (list: TimeTarget[], seq: number, attempt: number = 0): void => {
     const g = gRef.current
     const fixedS = parseIsoDate(cfg.startDate); const fixedE = parseIsoDate(cfg.endDate)
@@ -860,9 +894,13 @@ const Widget: React.FC<Props> = (props) => {
     const cached = list.filter(x => !!cacheOf(x)); const rest = list.filter(x => !cacheOf(x) && !cachePending(x))
     if (!cached.length && !rest.length) return // every layer is still loading its dates; the cache landing refits
     const local = fitRangeSafe(cached.map(x => cacheRange(cacheOf(x) as DateCache, win)), win)
-    const ask = rest.length ? dataRange(rest, (tt, field) => sdkStats(tt, field, props.id, win), 12000, win) : Promise.resolve({ start: NaN, end: NaN })
+    if (rangeAbortRef.current) { try { rangeAbortRef.current.abort() } catch (e) { /* ignore */ } }
+    const ac = typeof AbortController === 'function' ? new AbortController() : null
+    rangeAbortRef.current = ac
+    const ask = rest.length ? dataRange(rest, (tt, field) => sdkStats(tt, field, props.id, win, ac ? ac.signal : undefined), 12000, win) : Promise.resolve({ start: NaN, end: NaN })
     void ask.then(server => ({ start: fitRangeSafe([local, server], win).start, end: fitRangeSafe([local, server], win).end })).then(r => {
-      if (seq !== discoverSeq.current) return
+      // cancelled by a newer read: that read decides the range, and a cancel is never a failed read
+      if ((ac && ac.signal.aborted) || seq !== discoverSeq.current) return
       const d = domainRef.current; if (!d) return
       const got = isFinite(r.start) || isFinite(r.end)
       if (!got) {
@@ -976,7 +1014,8 @@ const Widget: React.FC<Props> = (props) => {
   /* ---------------------------------------------------------------- presentation */
 
   const exitPresent = (): void => {
-    if (bannerRef.current) { try { jmvRef.current && jmvRef.current.view.ui.remove(bannerRef.current.el) } catch (e) { /* ignore */ } bannerRef.current.destroy(); bannerRef.current = null }
+    if (flyAbortRef.current) { try { flyAbortRef.current.abort() } catch (e) { /* ignore */ } flyAbortRef.current = null }
+    if (bannerRef.current) { if (bannerOffRef.current) { bannerOffRef.current(); bannerOffRef.current = null } bannerRef.current.destroy(); bannerRef.current = null }
     try { if (document.fullscreenElement) void document.exitFullscreen() } catch (e) { /* ignore */ }
     if (spotRef.current) { spotRef.current.destroy(); spotRef.current = null }
     setSpotOn(false)
@@ -985,15 +1024,14 @@ const Widget: React.FC<Props> = (props) => {
     if (blackRef.current) { blackRef.current.destroy(); blackRef.current = null }
     if (narratorRef.current) narratorRef.current.stop()
     if (dwellSince.current) { dwellRef.current = addDwell(dwellRef.current, dwellSince.current.index, Date.now() - dwellSince.current.at); dwellSince.current = null }
-    const vv = jmvRef.current && jmvRef.current.view
-    if (vv && uiComponentsRef.current) { try { vv.ui.components = uiComponentsRef.current } catch (e) { /* ignore */ } uiComponentsRef.current = null }
+    if (stageUndoRef.current) { stageUndoRef.current(); stageUndoRef.current = null }
     if (presenterRef.current) { presenterRef.current.close(); presenterRef.current = null }
     setPresenterOpen(false)
     // the map goes back to how it was before the story changed it
     restoreLayers(layerUndoRef.current); layerUndoRef.current = []
     const v = jmvRef.current && jmvRef.current.view
     if (v && basemapPrevRef.current) { try { v.map.basemap = basemapPrevRef.current } catch (e) { /* ignore */ } basemapPrevRef.current = null }
-    try { if (v && typeof v.closePopup === 'function') v.closePopup() } catch (e) { /* ignore */ }
+    if (jmvRef.current) closeMapPopup(jmvRef.current)
     thumbsRef.current = new Map()
     setPresenting(false); presentingRef.current = false
     // the panel was collapsed during the show: now the close rules apply
@@ -1152,7 +1190,8 @@ const Widget: React.FC<Props> = (props) => {
       onClearInk: () => { presentRefs.current.clearInk() },
       onSpeed: () => { presentRefs.current.cycleSpeed(1) }
     }, { showProgress: cfg.presentProgress !== false, grid: cfg.chapterGrid !== false && chapters.length > 0, spotlight: cfg.allowSpotlight !== false, presenter: cfg.allowPresenterWindow !== false, ink: cfg.allowInk !== false, font: brand.font, dateSize: brand.dateSize, logo: brand.logo, logoHeight: brand.logoHeight, logoAlt: cfg.deckCredit || '' })
-    try { jmv.view.ui.add(banner.el, 'manual') } catch (e) { banner.destroy(); return }
+    try { bannerOffRef.current = addToMapManual(jmv, banner.el) } catch (e) { banner.destroy(); return }
+    flyAbortRef.current = typeof AbortController === 'function' ? new AbortController() : null
     banner.setChapters(chapters.map(x => ({ index: x.index, date: formatDate(x.ms, g), title: String(x.chapter.title || '') })))
     bannerRef.current = banner
     setTimeout(() => { banner.focus() }, 50)
@@ -1161,7 +1200,7 @@ const Widget: React.FC<Props> = (props) => {
     endReachedRef.current = false
     dwellRef.current = {}
     // a clean stage: the map's own buttons leave while the banner is up
-    if (cfg.presentCleanStage !== false) { try { uiComponentsRef.current = jmv.view.ui.components; jmv.view.ui.components = ['attribution'] } catch (e) { uiComponentsRef.current = null } }
+    if (cfg.presentCleanStage !== false) { try { stageUndoRef.current = cleanStage(jmv, [banner.el].concat(stampRef.current ? [stampRef.current] : [])) } catch (e) { stageUndoRef.current = null } }
     thumbsRef.current = new Map()
     setPresenting(true)
     announce(t('statusPresentOn'))
