@@ -3,8 +3,8 @@
   "generator": "exb-i18n-kit",
   "parts": {
     "runtime": {
-      "en": "4b5f4b327d8f",
-      "keys": 350,
+      "en": "7db0d9270e04",
+      "keys": 382,
       "hashes": {
         "_widgetLabel": "4d333d8b5b43",
         "selectMapHint": "dd5acaa945c9",
@@ -316,6 +316,38 @@
         "helpExportTitle": "f348bc314b66",
         "helpPresentDeck": "9bfc0b61a2b3",
         "helpPresentVideo": "dabedcb8dab8",
+        "historyTitle": "90ccd6497400",
+        "historyIntro": "934e5ef72865",
+        "historyNoLayers": "64168ae17013",
+        "historyLayer": "4343635cf237",
+        "historyFrom": "bdfa2f971da8",
+        "historyTo": "b48b6e1c4009",
+        "historyFind": "27679d3ca3a5",
+        "historyUseSlider": "64cd4788bd39",
+        "historyAsOf": "a8306872e51e",
+        "historyWorking": "8f6e912a267c",
+        "historyBadDates": "89d5e23573fb",
+        "historyFailed": "caea34ae79c0",
+        "historyNoShape": "9d290dd7053c",
+        "historySummary": "da7b9d01d7de",
+        "historyScope": "e75ed88a0ac5",
+        "historyIncomplete": "291b4f302e60",
+        "historyShow": "f74e7c930742",
+        "historyChanged": "32dcb40b9e22",
+        "historyAdded": "1795903d4ef7",
+        "historyRemoved": "9fe9a03dae19",
+        "historyNoneInList": "9b1801895cec",
+        "historyZoom": "ad7de50fb63f",
+        "historyZoomTo": "66e6a0364ef7",
+        "historyShapeChanged": "6eac61228837",
+        "historyFieldChange": "7705cee95cfc",
+        "historyMore": "7a73fda009a9",
+        "helpHistoryTitle": "f501c69bb331",
+        "helpHistory1": "eac4a2e96b02",
+        "helpHistory2": "53f6009b459b",
+        "helpHistory3": "2e797d4a84b9",
+        "helpHistory4": "e61337cc66c1",
+        "helpTroubleHistory": "f9e741b1f05c",
         "helpShareTitle": "960229377e67",
         "helpShare1": "3b4134bdb567",
         "helpShare2": "296c34cb9209",
@@ -359,16 +391,16 @@
       },
       "locales": {
         "ar": {
-          "file": "79101f0e22dd",
+          "file": "c1578748ec3c",
           "counts": {
-            "esri": 46,
+            "esri": 48,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -1696,6 +1728,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "زوم {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "تقاسم موعد",
               "src": "machine",
@@ -1879,16 +1916,16 @@
           }
         },
         "bg": {
-          "file": "45c3a72a1349",
+          "file": "663e25d03d44",
           "counts": {
-            "esri": 47,
+            "esri": 49,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -3216,6 +3253,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Увеличаване до {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Споделяне на дата",
               "src": "machine",
@@ -3399,16 +3441,16 @@
           }
         },
         "bs": {
-          "file": "0191818ea57d",
+          "file": "55890dd9f9b8",
           "counts": {
-            "esri": 46,
+            "esri": 48,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 165,
             "stale": 0,
-            "missing": 136
+            "missing": 166
           },
           "entries": {
             "_widgetLabel": {
@@ -4239,16 +4281,16 @@
           }
         },
         "ca": {
-          "file": "2438b1749b6a",
+          "file": "429a8684c066",
           "counts": {
-            "esri": 44,
+            "esri": 46,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 303,
+            "machine": 304,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -5586,6 +5628,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zoom a {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Compartir una data",
               "src": "machine",
@@ -5769,16 +5816,16 @@
           }
         },
         "cs": {
-          "file": "73ef3095dfe7",
+          "file": "caa425bd0301",
           "counts": {
-            "esri": 43,
+            "esri": 45,
             "esri-check": 6,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -7106,6 +7153,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Přiblížit {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Sdílení data",
               "src": "machine",
@@ -7289,16 +7341,16 @@
           }
         },
         "da": {
-          "file": "791c3e629de3",
+          "file": "dcf630c6e2db",
           "counts": {
-            "esri": 46,
+            "esri": 48,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 303,
+            "machine": 304,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -8636,6 +8688,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zoom til {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Deling af en dato",
               "src": "machine",
@@ -8819,16 +8876,16 @@
           }
         },
         "de": {
-          "file": "51aef737e925",
+          "file": "cfdc33df8f20",
           "counts": {
-            "esri": 47,
+            "esri": 49,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 302,
+            "machine": 303,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -10161,6 +10218,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zoom bis {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Ein Datum teilen",
               "src": "machine",
@@ -10344,16 +10406,16 @@
           }
         },
         "el": {
-          "file": "6ae81e1161dc",
+          "file": "f725e9f52ca3",
           "counts": {
-            "esri": 46,
+            "esri": 48,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -11681,6 +11743,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Εστίαση σε {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Κοινή χρήση ημερομηνίας",
               "src": "machine",
@@ -11864,16 +11931,16 @@
           }
         },
         "es": {
-          "file": "c8453e3ad39d",
+          "file": "f57199235adb",
           "counts": {
-            "esri": 45,
+            "esri": 47,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 302,
+            "machine": 303,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -13206,6 +13273,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zoom a {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Compartir una fecha",
               "src": "machine",
@@ -13389,16 +13461,16 @@
           }
         },
         "et": {
-          "file": "8ce1c91660c3",
+          "file": "684f0ec8ccad",
           "counts": {
-            "esri": 43,
+            "esri": 45,
             "esri-check": 6,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -14726,6 +14798,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Suurenda {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Kuupäeva jagamine",
               "src": "machine",
@@ -14909,16 +14986,16 @@
           }
         },
         "fi": {
-          "file": "a3905348b001",
+          "file": "fb3ab707a518",
           "counts": {
-            "esri": 44,
+            "esri": 46,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -16246,6 +16323,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Lähennä {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Päivän jakaminen",
               "src": "machine",
@@ -16429,16 +16511,16 @@
           }
         },
         "fr": {
-          "file": "685a0307a0d1",
+          "file": "585e76c7c23b",
           "counts": {
-            "esri": 42,
+            "esri": 44,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 305,
+            "machine": 306,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -17786,6 +17868,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zoom sur {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Partage d'une date",
               "src": "machine",
@@ -17969,16 +18056,16 @@
           }
         },
         "he": {
-          "file": "4d621c3bbb54",
+          "file": "4c3595579744",
           "counts": {
-            "esri": 46,
+            "esri": 48,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -19306,6 +19393,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "זום {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "שיתוף תאריך",
               "src": "machine",
@@ -19489,16 +19581,16 @@
           }
         },
         "hr": {
-          "file": "05b8503fdbe8",
+          "file": "c3bd4eadbec0",
           "counts": {
-            "esri": 46,
+            "esri": 48,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 301,
             "stale": 0,
-            "missing": 0
+            "missing": 30
           },
           "entries": {
             "_widgetLabel": {
@@ -21009,16 +21101,16 @@
           }
         },
         "hu": {
-          "file": "4ad832979d8e",
+          "file": "0e02bcea4047",
           "counts": {
-            "esri": 44,
+            "esri": 46,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -22346,6 +22438,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Nagyítás {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Dátum megosztása",
               "src": "machine",
@@ -22529,16 +22626,16 @@
           }
         },
         "id": {
-          "file": "e58a02ec68e2",
+          "file": "79dd15b3de77",
           "counts": {
-            "esri": 43,
+            "esri": 45,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 303,
+            "machine": 304,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -23876,6 +23973,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Perbesar ke {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Berbagi tanggal",
               "src": "machine",
@@ -24059,16 +24161,16 @@
           }
         },
         "it": {
-          "file": "b6244eb69bcc",
+          "file": "9160677e3e60",
           "counts": {
-            "esri": 48,
+            "esri": 50,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -25396,6 +25498,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zoom a {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Condividere una data",
               "src": "machine",
@@ -25579,16 +25686,16 @@
           }
         },
         "ja": {
-          "file": "33e3dd140ea8",
+          "file": "64ca7d45bdbc",
           "counts": {
-            "esri": 46,
+            "esri": 48,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -26916,6 +27023,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "ズームする {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "日付の共有",
               "src": "machine",
@@ -27099,16 +27211,16 @@
           }
         },
         "ko": {
-          "file": "e0e20da61e6d",
+          "file": "ad2db22f7095",
           "counts": {
-            "esri": 47,
+            "esri": 49,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -28436,6 +28548,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "줌에서 {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "자주 묻는 질문",
               "src": "machine",
@@ -28619,16 +28736,16 @@
           }
         },
         "lt": {
-          "file": "b3c4e008e6b5",
+          "file": "2e9a75a4c8ef",
           "counts": {
-            "esri": 44,
+            "esri": 46,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -29956,6 +30073,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Padidinti iki {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Dalijimasis data",
               "src": "machine",
@@ -30139,16 +30261,16 @@
           }
         },
         "lv": {
-          "file": "0619a6050c2f",
+          "file": "0d936a25de2b",
           "counts": {
-            "esri": 47,
+            "esri": 49,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -31476,6 +31598,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Palielināt uz {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Datuma kopīgošana",
               "src": "machine",
@@ -31659,16 +31786,16 @@
           }
         },
         "no": {
-          "file": "14ad20483e59",
+          "file": "e386b6e30e7f",
           "counts": {
-            "esri": 46,
+            "esri": 48,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 303,
+            "machine": 304,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -33006,6 +33133,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zoom til {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Deling av dato",
               "src": "machine",
@@ -33189,16 +33321,16 @@
           }
         },
         "nl": {
-          "file": "51c3e0074888",
+          "file": "d3c85de28315",
           "counts": {
-            "esri": 48,
+            "esri": 50,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -34526,6 +34658,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zoomen naar {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Een datum delen",
               "src": "machine",
@@ -34709,16 +34846,16 @@
           }
         },
         "pl": {
-          "file": "91d22cb3100d",
+          "file": "f92f4fb76e6f",
           "counts": {
-            "esri": 43,
+            "esri": 45,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 302,
+            "machine": 303,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -36051,6 +36188,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Powiększ {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Wymiana daty",
               "src": "machine",
@@ -36234,16 +36376,16 @@
           }
         },
         "pt-br": {
-          "file": "be3d00689c32",
+          "file": "58b99191f1a8",
           "counts": {
-            "esri": 46,
+            "esri": 48,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 303,
+            "machine": 304,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -37581,6 +37723,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zoom para {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Compartilhando uma data",
               "src": "machine",
@@ -37764,16 +37911,16 @@
           }
         },
         "pt-pt": {
-          "file": "8318252393be",
+          "file": "6e9f97760dde",
           "counts": {
-            "esri": 43,
+            "esri": 45,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 303,
+            "machine": 304,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -39111,6 +39258,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Ampliar para {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Partilhar uma data",
               "src": "machine",
@@ -39294,16 +39446,16 @@
           }
         },
         "ro": {
-          "file": "49c4fc1037f8",
+          "file": "9d148e782bf4",
           "counts": {
-            "esri": 43,
+            "esri": 45,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 302,
+            "machine": 303,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -40636,6 +40788,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Măreşte la {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Partajarea unei date",
               "src": "machine",
@@ -40819,16 +40976,16 @@
           }
         },
         "ru": {
-          "file": "c16325454e63",
+          "file": "d7da57bec00a",
           "counts": {
-            "esri": 43,
+            "esri": 45,
             "esri-check": 6,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -42156,6 +42313,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Зум для {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Поделиться датой",
               "src": "machine",
@@ -42339,16 +42501,16 @@
           }
         },
         "sk": {
-          "file": "8d18cedb38d5",
+          "file": "d748f01b7f21",
           "counts": {
-            "esri": 44,
+            "esri": 46,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -43676,6 +43838,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Priblížiť {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Zdieľanie dátumu",
               "src": "machine",
@@ -43859,16 +44026,16 @@
           }
         },
         "sl": {
-          "file": "3a6b59ba8f48",
+          "file": "c1e4a13ee878",
           "counts": {
-            "esri": 47,
+            "esri": 49,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -45196,6 +45363,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Povečaj {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Souporaba datuma",
               "src": "machine",
@@ -45379,16 +45551,16 @@
           }
         },
         "sr": {
-          "file": "d956d83f0ca2",
+          "file": "ed3224dd1d94",
           "counts": {
-            "esri": 46,
+            "esri": 48,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -46716,6 +46888,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zumiraj na {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Delimo sastanak.",
               "src": "machine",
@@ -46899,16 +47076,16 @@
           }
         },
         "sv": {
-          "file": "999e2c5ec027",
+          "file": "8eb523e269e0",
           "counts": {
-            "esri": 47,
+            "esri": 49,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 302,
+            "machine": 303,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -48241,6 +48418,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zooma till {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Dela ett datum",
               "src": "machine",
@@ -48424,16 +48606,16 @@
           }
         },
         "th": {
-          "file": "5fd01b4ef481",
+          "file": "6a228883a412",
           "counts": {
-            "esri": 49,
+            "esri": 51,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -49761,6 +49943,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "ย่อ/ ขยาย {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "แบ่งปันวันที่",
               "src": "machine",
@@ -49944,16 +50131,16 @@
           }
         },
         "tr": {
-          "file": "a258be766909",
+          "file": "aacf53affbd0",
           "counts": {
-            "esri": 46,
+            "esri": 48,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 302,
+            "machine": 303,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -51286,6 +51473,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Zoom'a {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Bir tarihi Paylaş",
               "src": "machine",
@@ -51469,16 +51661,16 @@
           }
         },
         "zh-cn": {
-          "file": "e747700c0eb4",
+          "file": "3ff421b35f4d",
           "counts": {
-            "esri": 48,
+            "esri": 50,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -52806,6 +52998,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "缩放到 {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "共享日期",
               "src": "machine",
@@ -52989,16 +53186,16 @@
           }
         },
         "uk": {
-          "file": "f986cefa9d38",
+          "file": "5298771527a1",
           "counts": {
-            "esri": 45,
+            "esri": 47,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -54326,6 +54523,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Зомбі до {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Частування дати",
               "src": "machine",
@@ -54509,16 +54711,16 @@
           }
         },
         "vi": {
-          "file": "b8f2f9a495ea",
+          "file": "e12317a97efb",
           "counts": {
-            "esri": 48,
+            "esri": 50,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -55846,6 +56048,11 @@
               "src": "machine",
               "h": "dabedcb8dab8"
             },
+            "historyZoomTo": {
+              "t": "Phóng to {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
+            },
             "helpShareTitle": {
               "t": "Chia sẻ một ngày",
               "src": "machine",
@@ -56029,16 +56236,16 @@
           }
         },
         "zh-hk": {
-          "file": "54f2a95ecb26",
+          "file": "a5e43ad0e154",
           "counts": {
-            "esri": 48,
+            "esri": 50,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -57365,6 +57572,11 @@
               "t": "影片以WebM影片的形式記錄整段時間, 地圖在記錄時會播放",
               "src": "machine",
               "h": "dabedcb8dab8"
+            },
+            "historyZoomTo": {
+              "t": "放大到 {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
             },
             "helpShareTitle": {
               "t": "分享日期",
@@ -57549,16 +57761,16 @@
           }
         },
         "zh-tw": {
-          "file": "081c279551aa",
+          "file": "6b998c4701fc",
           "counts": {
-            "esri": 47,
+            "esri": 49,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 301,
+            "machine": 302,
             "stale": 0,
-            "missing": 0
+            "missing": 29
           },
           "entries": {
             "_widgetLabel": {
@@ -58885,6 +59097,11 @@
               "t": "影片以WebM影片的形式記錄整段時間, 地圖在記錄時會播放",
               "src": "machine",
               "h": "dabedcb8dab8"
+            },
+            "historyZoomTo": {
+              "t": "放大到 {name}",
+              "src": "machine",
+              "h": "66e6a0364ef7"
             },
             "helpShareTitle": {
               "t": "分享日期",
@@ -59071,8 +59288,8 @@
       }
     },
     "setting": {
-      "en": "c58caaed3293",
-      "keys": 236,
+      "en": "784e44bf0d64",
+      "keys": 238,
       "hashes": {
         "selectMap": "b6264e639e34",
         "selectMapHint": "4f8142a38a31",
@@ -59248,6 +59465,8 @@
         "cornerTopRight": "c1cc898f9464",
         "cornerBottomLeft": "1a7ce96fd009",
         "cornerBottomRight": "c2fc57681a0f",
+        "allowHistory": "11af2b8bd1b4",
+        "allowHistoryHint": "6b16347f1774",
         "highlightNew": "913df44ce12d",
         "highlightNewHint": "1bb28688971b",
         "brandTitle": "bed360e55d93",
@@ -59313,7 +59532,7 @@
       },
       "locales": {
         "ar": {
-          "file": "02f7139a397d",
+          "file": "20758aea64da",
           "counts": {
             "esri": 34,
             "esri-check": 2,
@@ -59322,7 +59541,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -60328,7 +60547,7 @@
           }
         },
         "bg": {
-          "file": "462b5e2d1daf",
+          "file": "462ed3b3cfd5",
           "counts": {
             "esri": 35,
             "esri-check": 1,
@@ -60337,7 +60556,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -61343,7 +61562,7 @@
           }
         },
         "bs": {
-          "file": "9d67cd2e5444",
+          "file": "5c15776f5d14",
           "counts": {
             "esri": 34,
             "esri-check": 1,
@@ -61352,7 +61571,7 @@
             "existing": 0,
             "machine": 19,
             "stale": 0,
-            "missing": 182
+            "missing": 184
           },
           "entries": {
             "granularity": {
@@ -61453,7 +61672,7 @@
           }
         },
         "ca": {
-          "file": "731d81645779",
+          "file": "20ed0da977e8",
           "counts": {
             "esri": 33,
             "esri-check": 1,
@@ -61462,7 +61681,7 @@
             "existing": 0,
             "machine": 202,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -62478,7 +62697,7 @@
           }
         },
         "cs": {
-          "file": "d74a37db7cf9",
+          "file": "5424f12216d6",
           "counts": {
             "esri": 32,
             "esri-check": 1,
@@ -62487,7 +62706,7 @@
             "existing": 0,
             "machine": 203,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -63508,7 +63727,7 @@
           }
         },
         "da": {
-          "file": "df8ad1d4f7bb",
+          "file": "9d7a7d0d2cd0",
           "counts": {
             "esri": 32,
             "esri-check": 1,
@@ -63517,7 +63736,7 @@
             "existing": 0,
             "machine": 203,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -64538,7 +64757,7 @@
           }
         },
         "de": {
-          "file": "0d5779fb21eb",
+          "file": "8e4d00dd57e7",
           "counts": {
             "esri": 33,
             "esri-check": 1,
@@ -64547,7 +64766,7 @@
             "existing": 0,
             "machine": 202,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -65563,7 +65782,7 @@
           }
         },
         "el": {
-          "file": "929bd2ca9260",
+          "file": "51cfc514e436",
           "counts": {
             "esri": 33,
             "esri-check": 3,
@@ -65572,7 +65791,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -66578,7 +66797,7 @@
           }
         },
         "es": {
-          "file": "fc9b69e830e6",
+          "file": "00b77c20d596",
           "counts": {
             "esri": 31,
             "esri-check": 4,
@@ -66587,7 +66806,7 @@
             "existing": 0,
             "machine": 201,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -67598,7 +67817,7 @@
           }
         },
         "et": {
-          "file": "47d272ca1f0c",
+          "file": "0e89f5c230f8",
           "counts": {
             "esri": 34,
             "esri-check": 1,
@@ -67607,7 +67826,7 @@
             "existing": 0,
             "machine": 201,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -68618,7 +68837,7 @@
           }
         },
         "fi": {
-          "file": "9c7635046b95",
+          "file": "e02f5a11cbdd",
           "counts": {
             "esri": 35,
             "esri-check": 1,
@@ -68627,7 +68846,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -69633,7 +69852,7 @@
           }
         },
         "fr": {
-          "file": "3d54dc9dd606",
+          "file": "97139efa3f87",
           "counts": {
             "esri": 31,
             "esri-check": 1,
@@ -69642,7 +69861,7 @@
             "existing": 0,
             "machine": 204,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -70668,7 +70887,7 @@
           }
         },
         "he": {
-          "file": "2e6c84fca2c5",
+          "file": "c526c8086a38",
           "counts": {
             "esri": 34,
             "esri-check": 2,
@@ -70677,7 +70896,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -71683,7 +71902,7 @@
           }
         },
         "hr": {
-          "file": "622c84161cf9",
+          "file": "61417042a09c",
           "counts": {
             "esri": 34,
             "esri-check": 1,
@@ -71692,7 +71911,7 @@
             "existing": 0,
             "machine": 201,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -72703,7 +72922,7 @@
           }
         },
         "hu": {
-          "file": "6704f78bfbe7",
+          "file": "3e82459a5476",
           "counts": {
             "esri": 33,
             "esri-check": 2,
@@ -72712,7 +72931,7 @@
             "existing": 0,
             "machine": 201,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -73723,7 +73942,7 @@
           }
         },
         "id": {
-          "file": "12a261d77452",
+          "file": "72e026bbbe04",
           "counts": {
             "esri": 31,
             "esri-check": 2,
@@ -73732,7 +73951,7 @@
             "existing": 0,
             "machine": 203,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -74753,7 +74972,7 @@
           }
         },
         "it": {
-          "file": "cacefd50f7a8",
+          "file": "5dcd14a65fee",
           "counts": {
             "esri": 33,
             "esri-check": 3,
@@ -74762,7 +74981,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -75768,7 +75987,7 @@
           }
         },
         "ja": {
-          "file": "2caa129642e1",
+          "file": "059c52d3fdd4",
           "counts": {
             "esri": 35,
             "esri-check": 1,
@@ -75777,7 +75996,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -76783,7 +77002,7 @@
           }
         },
         "ko": {
-          "file": "c59ad2a10a68",
+          "file": "be09e01138d1",
           "counts": {
             "esri": 35,
             "esri-check": 1,
@@ -76792,7 +77011,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -77798,7 +78017,7 @@
           }
         },
         "lt": {
-          "file": "c303a9fba23b",
+          "file": "021b922c2db8",
           "counts": {
             "esri": 31,
             "esri-check": 5,
@@ -77807,7 +78026,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -78813,7 +79032,7 @@
           }
         },
         "lv": {
-          "file": "fbe553c6c6a7",
+          "file": "d9ed2b53ef24",
           "counts": {
             "esri": 32,
             "esri-check": 4,
@@ -78822,7 +79041,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -79828,7 +80047,7 @@
           }
         },
         "no": {
-          "file": "547d6dbbab74",
+          "file": "debbb57050cb",
           "counts": {
             "esri": 33,
             "esri-check": 1,
@@ -79837,7 +80056,7 @@
             "existing": 0,
             "machine": 202,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -80853,7 +81072,7 @@
           }
         },
         "nl": {
-          "file": "892cd1d9a929",
+          "file": "f143c92b250b",
           "counts": {
             "esri": 32,
             "esri-check": 2,
@@ -80862,7 +81081,7 @@
             "existing": 0,
             "machine": 202,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -81878,7 +82097,7 @@
           }
         },
         "pl": {
-          "file": "565a489037a6",
+          "file": "73d6a25413a4",
           "counts": {
             "esri": 32,
             "esri-check": 3,
@@ -81887,7 +82106,7 @@
             "existing": 0,
             "machine": 201,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -82898,7 +83117,7 @@
           }
         },
         "pt-br": {
-          "file": "82b41a26ba58",
+          "file": "e39a88f65ca7",
           "counts": {
             "esri": 33,
             "esri-check": 1,
@@ -82907,7 +83126,7 @@
             "existing": 0,
             "machine": 202,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -83923,7 +84142,7 @@
           }
         },
         "pt-pt": {
-          "file": "544fb9354a93",
+          "file": "a53390db570c",
           "counts": {
             "esri": 33,
             "esri-check": 1,
@@ -83932,7 +84151,7 @@
             "existing": 0,
             "machine": 202,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -84948,7 +85167,7 @@
           }
         },
         "ro": {
-          "file": "a52a95dd87f1",
+          "file": "e1a85f34c6d3",
           "counts": {
             "esri": 30,
             "esri-check": 3,
@@ -84957,7 +85176,7 @@
             "existing": 0,
             "machine": 203,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -85978,7 +86197,7 @@
           }
         },
         "ru": {
-          "file": "b78d977e4869",
+          "file": "691961c95ea1",
           "counts": {
             "esri": 35,
             "esri-check": 1,
@@ -85987,7 +86206,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -86993,7 +87212,7 @@
           }
         },
         "sk": {
-          "file": "9f4e938d017d",
+          "file": "bb2af5adfb28",
           "counts": {
             "esri": 29,
             "esri-check": 5,
@@ -87002,7 +87221,7 @@
             "existing": 0,
             "machine": 202,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -88018,7 +88237,7 @@
           }
         },
         "sl": {
-          "file": "9cf4fd43e75c",
+          "file": "428c9f241ef3",
           "counts": {
             "esri": 35,
             "esri-check": 1,
@@ -88027,7 +88246,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -89033,7 +89252,7 @@
           }
         },
         "sr": {
-          "file": "c65c3af05c69",
+          "file": "8aa5b7172d45",
           "counts": {
             "esri": 33,
             "esri-check": 1,
@@ -89042,7 +89261,7 @@
             "existing": 0,
             "machine": 202,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -90058,7 +90277,7 @@
           }
         },
         "sv": {
-          "file": "8a9bc3b95171",
+          "file": "5772c9f7ca4f",
           "counts": {
             "esri": 29,
             "esri-check": 2,
@@ -90067,7 +90286,7 @@
             "existing": 0,
             "machine": 205,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -91098,7 +91317,7 @@
           }
         },
         "th": {
-          "file": "8994797de5c4",
+          "file": "4072602f9174",
           "counts": {
             "esri": 33,
             "esri-check": 3,
@@ -91107,7 +91326,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -92113,7 +92332,7 @@
           }
         },
         "tr": {
-          "file": "4e272d2b5478",
+          "file": "f19a20c72829",
           "counts": {
             "esri": 33,
             "esri-check": 2,
@@ -92122,7 +92341,7 @@
             "existing": 0,
             "machine": 201,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -93133,7 +93352,7 @@
           }
         },
         "zh-cn": {
-          "file": "fb6bba5a35b0",
+          "file": "35e56eeaee16",
           "counts": {
             "esri": 35,
             "esri-check": 1,
@@ -93142,7 +93361,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -94148,7 +94367,7 @@
           }
         },
         "uk": {
-          "file": "36929a2ad85b",
+          "file": "18014d8a1e77",
           "counts": {
             "esri": 35,
             "esri-check": 1,
@@ -94157,7 +94376,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -95163,7 +95382,7 @@
           }
         },
         "vi": {
-          "file": "d1b5abd04eb8",
+          "file": "25feddd86574",
           "counts": {
             "esri": 35,
             "esri-check": 1,
@@ -95172,7 +95391,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -96178,7 +96397,7 @@
           }
         },
         "zh-hk": {
-          "file": "9719cc8865db",
+          "file": "8b198a899c82",
           "counts": {
             "esri": 35,
             "esri-check": 1,
@@ -96187,7 +96406,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {
@@ -97193,7 +97412,7 @@
           }
         },
         "zh-tw": {
-          "file": "9719cc8865db",
+          "file": "8b198a899c82",
           "counts": {
             "esri": 35,
             "esri-check": 1,
@@ -97202,7 +97421,7 @@
             "existing": 0,
             "machine": 200,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "selectMapHint": {

@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "右上",
         cornerBottomLeft: "左下",
         cornerBottomRight: "右下",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "突出变化",
         highlightNewHint: "当滑动器向前移动时,自上一个位置以来出现的特性会发光一段时间.",
         brandTitle: "演示文稿外观",

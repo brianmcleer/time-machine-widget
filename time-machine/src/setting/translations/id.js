@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "Kanan atas",
         cornerBottomLeft: "Kiri bawah",
         cornerBottomRight: "Kanan bawah",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "Sorot apa yang berubah",
         highlightNewHint: "Ketika slider bergerak maju, fitur yang muncul sejak posisi sebelumnya bersinar sejenak.",
         brandTitle: "Tampilan presentasi",

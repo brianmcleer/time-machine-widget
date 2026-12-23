@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "Сверху справа",
         cornerBottomLeft: "Снизу слева",
         cornerBottomRight: "Снизу справа",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "Подчеркните, что изменилось",
         highlightNewHint: "Когда ползунок движется вперед, на мгновение светятся особенности, появившиеся с момента предыдущего положения.",
         brandTitle: "Презентационный взгляд",

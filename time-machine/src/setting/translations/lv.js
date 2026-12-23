@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "Augšā pa labi",
         cornerBottomLeft: "Apakšā pa kreisi",
         cornerBottomRight: "Apakšā pa labi",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "Izcelt to, kas mainīts",
         highlightNewHint: "Kad slīdnis pārvietojas uz priekšu, funkcijas, kas parādījās kopš iepriekšējās pozīcijas spīd uz brīdi.",
         brandTitle: "Prezentācijas izskats",

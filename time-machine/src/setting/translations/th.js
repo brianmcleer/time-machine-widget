@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "ด้านบนขวา",
         cornerBottomLeft: "ด้านล่างซ้าย",
         cornerBottomRight: "ด้านล่างขวา",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "เน้นสิ่งที่เปลี่ยนไป",
         highlightNewHint: "เมื่อแถบเลื่อนเคลื่อนไปข้างหน้า ลักษณะที่ปรากฏตั้งแต่ ตําแหน่งก่อนหน้านี้เรืองแสงสักครู่",
         brandTitle: "รูปลักษณ์การนําเสนอ",

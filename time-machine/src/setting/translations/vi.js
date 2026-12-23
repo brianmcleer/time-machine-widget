@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "Trên cùng bên phải",
         cornerBottomLeft: "Dưới cùng bên trái",
         cornerBottomRight: "Dưới cùng bên phải",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "Tô sáng điều đã thay đổi",
         highlightNewHint: "Khi con trượt tiến về phía trước, những đặc điểm xuất hiện từ vị trí trước đó phát sáng trong một lúc.",
         brandTitle: "Trình chiếu",

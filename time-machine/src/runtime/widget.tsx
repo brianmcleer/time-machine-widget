@@ -22,6 +22,7 @@ import { type IMConfig, type Config, type TimeMode, type Granularity, CONFIG_DEF
 import defaultMessages from './translations/default'
 import HelpPopup from './components/HelpPopup'
 import FirstRunHint from './components/FirstRunHint'
+import HistoryPanel from './components/HistoryPanel'
 import { buildHelpSections, type HelpFeatures } from './helpSections'
 import { useTokens } from './theme'
 import { beacon } from '../shared/beacon'
@@ -1558,6 +1559,7 @@ const Widget: React.FC<Props> = (props) => {
     story: cfg.allowStoryDraft !== false,
     deck: cfg.allowDeck !== false,
     video: cfg.allowVideo !== false,
+    history: cfg.allowHistory === true,
     highlight: cfg.highlightNew !== false,
     cleanStage: cfg.presentCleanStage !== false,
     stamp: cfg.showMapStamp !== false,
@@ -1953,6 +1955,11 @@ const Widget: React.FC<Props> = (props) => {
               </div>
             )}
 
+            {cfg.allowHistory === true && jmv?.view && (
+              <HistoryPanel view={jmv.view} sliderMs={dateA} t={t} locale={__locale()} widgetId={props.id}
+                onAction={(name: string) => { beaconRef.current?.action(name) }}
+                onError={(err: any, where: string) => { beaconRef.current?.error(err, where) }} />
+            )}
             {cfg.showLayerList !== false && (targets.length > 0 || yearSets.length > 0) && (
               <div className='tm-section'>
                 <button type='button' className='tm-sechead' aria-expanded={listOpen} onClick={() => { setListOpen(o => !o) }}>

@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "Viršuje dešinėje",
         cornerBottomLeft: "Apačioje kairėje",
         cornerBottomRight: "Apačioje dešinėje",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "Paryškinti tai, kas pasikeitė",
         highlightNewHint: "Kai slankiklį juda į priekį, funkcijos, kurios atsirado nuo ankstesnės pozicijos švyti akimirką.",
         brandTitle: "Name",

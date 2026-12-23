@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "En haut à droite",
         cornerBottomLeft: "En bas à gauche",
         cornerBottomRight: "En bas à droite",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "Mettre en évidence ce qui a changé",
         highlightNewHint: "Lorsque le curseur avance, les caractéristiques qui sont apparues depuis la position précédente brillent un moment.",
         brandTitle: "Présentation",

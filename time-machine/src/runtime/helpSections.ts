@@ -37,6 +37,8 @@ export interface HelpFeatures {
   stage: boolean
   pace: boolean
   video: boolean
+  /** The builder turned on the History section. */
+  history: boolean
   highlight: boolean
   cleanStage: boolean
   stamp: boolean
@@ -127,6 +129,15 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
       }]
     : []
 
+  const history = f.history
+    ? [{
+        key: 'history',
+        icon: 'reset',
+        title: t('helpHistoryTitle'),
+        body: [t('helpHistory1'), t('helpHistory2'), t('helpHistory3'), t('helpHistory4')]
+      }]
+    : []
+
   return [
     { key: 'start', icon: 'clock', title: t('helpStartTitle'), ordered: true, body: start },
     ...modes,
@@ -136,6 +147,7 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
     ...stage,
     ...story,
     ...exp,
+    ...history,
     ...share,
     { key: 'keep', icon: 'folder', title: t('helpKeepTitle'), body: [t('helpKeep1'), ...when(f.client, 'helpKeepClient'), t('helpReset'), f.restoreOnClose ? t('helpKeepRestore') : t('helpKeepStay')] },
     {
@@ -145,7 +157,7 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
       body: [
         t('helpTrouble1'), t('helpTrouble2'), ...when(f.compare, 'helpTrouble3'), ...when(f.present, 'helpTroublePresent'),
         t('helpTrouble4'), t('helpTroubleRange'), ...when(f.present && f.presenter, 'helpTroublePresenter'), ...when(f.present, 'helpTroubleVoice'),
-        ...when(f.present && f.story && f.deck && f.video, 'helpTroubleVideo'), ...when(f.present && f.story && f.deck, 'helpTroubleDownload'),
+        ...when(f.history, 'helpTroubleHistory'), ...when(f.present && f.story && f.deck && f.video, 'helpTroubleVideo'), ...when(f.present && f.story && f.deck, 'helpTroubleDownload'),
         ...when(f.shareLink || (f.present && f.story), 'helpTroubleCopy'), t('helpTroubleContact')
       ]
     },

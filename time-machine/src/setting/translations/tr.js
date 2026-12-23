@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "Sağ üst",
         cornerBottomLeft: "Sol alt",
         cornerBottomRight: "Sağ alt",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "Highlight ne değişti",
         highlightNewHint: "slider ileriye doğru hareket ettiğinde, bir an için önceki pozisyondan beri ortaya çıkan özellikler.",
         brandTitle: "Sunum görünümü",

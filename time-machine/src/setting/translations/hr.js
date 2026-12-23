@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "Gore desno",
         cornerBottomLeft: "Donje lijevo",
         cornerBottomRight: "Donje desno",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "Istaknite što se promijenilo",
         highlightNewHint: "Kada se klizač kreće naprijed, značajke koje su se pojavile od prethodnog položaja sjaje na trenutak.",
         brandTitle: "Prezentacijski izgled",

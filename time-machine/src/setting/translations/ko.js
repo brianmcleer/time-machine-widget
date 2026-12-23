@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "오른쪽 상단",
         cornerBottomLeft: "왼쪽 하단",
         cornerBottomRight: "오른쪽 하단",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "변화하는 것",
         highlightNewHint: "슬라이더가 앞으로 이동할 때, 이전 위치가 순간에 놀기 때문에 등장한 기능.",
         brandTitle: "발표 보기",

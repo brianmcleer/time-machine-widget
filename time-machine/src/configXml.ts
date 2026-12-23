@@ -98,7 +98,7 @@ function nodeToValue (node: CfgNode): any {
   return text
 }
 
-const BOOL_KEYS = ['fitRangeToData', 'allowStepChange', 'allowRange', 'allowCompare', 'allowPlay', 'autoDiscover', 'restoreOnClose', 'showLayerList', 'showDateInputs', 'showHelp', 'showCounts', 'showActivity', 'allowShareLink', 'rememberDate', 'allowPresent', 'presentLoop', 'presentProgress', 'allowStoryDraft', 'allowPresenterWindow', 'allowSpotlight', 'chapterGrid', 'allowDeck', 'allowInk', 'narrate', 'presentCleanStage', 'showMapStamp', 'highlightNew', 'allowVideo', 'clientSide', 'telemetry']
+const BOOL_KEYS = ['fitRangeToData', 'allowStepChange', 'allowRange', 'allowCompare', 'allowPlay', 'autoDiscover', 'restoreOnClose', 'showLayerList', 'showDateInputs', 'showHelp', 'showCounts', 'showActivity', 'allowShareLink', 'rememberDate', 'allowPresent', 'presentLoop', 'presentProgress', 'allowStoryDraft', 'allowPresenterWindow', 'allowSpotlight', 'chapterGrid', 'allowDeck', 'allowInk', 'narrate', 'presentCleanStage', 'showMapStamp', 'highlightNew', 'allowVideo', 'allowHistory', 'clientSide', 'telemetry']
 const NUM_KEYS = ['playIntervalMs', 'chapterHoldMs', 'minYear', 'maxYear', 'flyMs', 'stepSize', 'presentMinutes', 'videoSeconds', 'clientMaxFeatures', 'brandDateSize', 'brandRadius', 'brandLogoHeight']
 
 /** Parse, check the root, and coerce hand-edited strings back to their real types. */

@@ -2,6 +2,19 @@
 
 All notable changes to the Time Machine widget. Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 1.1.0 (2026-12-23)
+
+- New (off by default): History. Turn on **History (what changed between two dates)** in the settings and the panel gets a History section. Choose a layer and two dates, press Find changes, and the widget lists what was added, removed and changed in between, with the fields that changed and their old and new values. Press a name to zoom to it; a removed feature is shown where it used to be.
+- **Draw this layer as it was on the first date** shows the old shapes on the map. Unticking it, or closing the widget, puts the layer back exactly as it was.
+- This reads the layer's own record of edits (geodatabase archiving), not a date field, so it also catches attribute edits and deletions. Only feature layers whose service reports it can answer "as of a date" are offered: an archive-enabled enterprise geodatabase layer, not a hosted layer.
+- Only what is inside the current map view is compared, up to 4,000 features for each date. Beyond that the result says it is not complete and asks you to zoom in. Editor tracking and storage fields are left out of the comparison. A different shape length or area is reported as "The shape changed".
+- Requests start from `createQuery()` so the layer's own filter is kept, and each one can be cancelled: a second Find changes replaces the first, and closing the widget stops what is running.
+- Help guide: a History section and a troubleshooting line, shown only when the setting is on. The setting round-trips through the XML export.
+- Tests: 14 more (`tests/history.test.js`), 104 in all.
+- Apps already built are unchanged until the setting is turned on.
+- Translations: the new text is English until the next `exb-i18n sync`.
+- Seen in a running app (EB 1.22, Chrome) against an archive-enabled layer: Find changes compared two dates and reported 0 added, 0 removed, 0 changed, 7 the same. No test layer had edits in its archive, so the added, removed and changed lists are covered by the tests only.
+
 ## 1.0.2 (2026-12-04)
 
 Esri check for Experience Builder 1.22 (Maps SDK for JavaScript 5.2.0, `@arcgis/core` 5.2.0). See `docs/esri-guidance.md`.

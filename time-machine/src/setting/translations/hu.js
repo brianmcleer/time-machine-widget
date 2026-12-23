@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "Jobb felső",
         cornerBottomLeft: "Bal alsó",
         cornerBottomRight: "Jobb alsó",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "A változás kiemelése",
         highlightNewHint: "Amikor a csúszka halad előre, funkciók, amelyek az előző pozíció óta megjelent világít egy pillanatra.",
         brandTitle: "Bemutató megjelenés",

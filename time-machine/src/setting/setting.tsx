@@ -799,6 +799,10 @@ export default class Setting extends React.PureComponent<SettingProps, State> {
               <div className='tm-hint'>{m.stampPositionHint}</div>
             </SettingRow>
           )}
+          <SettingRow label={m.allowHistory}>
+            <Switch checked={this.get('allowHistory') === true} aria-label={m.allowHistory} onChange={(e: any) => { this.set('allowHistory', !!e.target.checked) }} />
+          </SettingRow>
+          <div className='tm-hint'>{m.allowHistoryHint}</div>
           <SettingRow label={m.highlightNew}>
             <Switch checked={this.get('highlightNew') !== false} aria-label={m.highlightNew} onChange={(e: any) => { this.set('highlightNew', !!e.target.checked) }} />
           </SettingRow>

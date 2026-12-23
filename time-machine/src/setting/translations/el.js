@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "Επάνω δεξιά",
         cornerBottomLeft: "Κάτω αριστερά",
         cornerBottomRight: "Κάτω δεξιά",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "Τονισμός του τι άλλαξε",
         highlightNewHint: "Όταν η κύλιση κινείται προς τα εμπρός, χαρακτηριστικά που εμφανίστηκαν από την προηγούμενη θέση λάμπουν για μια στιγμή.",
         brandTitle: "Εμφάνιση παρουσίασης",

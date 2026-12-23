@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "צד ימין למעלה",
         cornerBottomLeft: "צד שמאל למטה",
         cornerBottomRight: "צד ימין למטה",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "אור גבוה מה השתנה",
         highlightNewHint: "כאשר השקופית נעה קדימה, תכונות שהופיעו מאז בוהק המיקום הקודם לרגע.",
         brandTitle: "מראה",

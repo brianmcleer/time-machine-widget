@@ -177,6 +177,8 @@ export default {
   cornerTopRight: 'Top right',
   cornerBottomLeft: 'Bottom left',
   cornerBottomRight: 'Bottom right',
+  allowHistory: 'History (what changed between two dates)',
+  allowHistoryHint: 'Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.',
   highlightNew: 'Highlight what changed',
   highlightNewHint: 'When the slider moves forward, features that appeared since the previous position glow for a moment.',
   brandTitle: 'Presentation look',

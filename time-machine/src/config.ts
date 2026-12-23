@@ -181,6 +181,9 @@ export interface Config {
   stampPosition?: 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'
   /** Briefly highlight features that appeared since the previous slider position. */
   highlightNew?: boolean
+  /** History section: for layers kept on an archive-enabled geodatabase, list what was added, removed
+   *  and changed between two dates, and draw a layer as it was on a date. Off unless set to true. */
+  allowHistory?: boolean
   /** Video export (WebM) in the Story chapters section. */
   allowVideo?: boolean
   /** Length of the exported video in seconds. */
@@ -270,6 +273,7 @@ export const CONFIG_DEFAULTS: Required<Omit<Config, 'startDate' | 'endDate' | 'd
   showMapStamp: true,
   stampPosition: 'top-right',
   highlightNew: true,
+  allowHistory: false,
   allowVideo: true,
   videoSeconds: 30,
   allowInk: true,

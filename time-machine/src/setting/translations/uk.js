@@ -177,6 +177,8 @@ System.register([], function (e) {
         cornerTopRight: "Зверху справа",
         cornerBottomLeft: "Знизу зліва",
         cornerBottomRight: "Знизу справа",
+        allowHistory: "History (what changed between two dates)",
+        allowHistoryHint: "Lists what was added, removed and changed between two dates, for feature layers on an archive-enabled geodatabase. Off by default.",
         highlightNew: "Виділіть, що змінилося",
         highlightNewHint: "Коли слайдер рухається вперед, функції, які з'явилися з попереднього положення світиться за хвилину.",
         brandTitle: "Презентація",
